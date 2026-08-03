@@ -1,0 +1,8 @@
+{
+  "run_id": "run4",
+  "config": "/home/ubuntu/mlops-assignment-e2e-ml-pipeline/runs/run4/config.json",
+  "preds": "/home/ubuntu/mlops-assignment-e2e-ml-pipeline/runs/run4/run-agent/preds.json",
+  "trajectories": "/home/ubuntu/mlops-assignment-e2e-ml-pipeline/runs/run4/run-agent",
+  "eval_logs": "/home/ubuntu/mlops-assignment-e2e-ml-pipeline/runs/run4/run-eval",
+  "metrics": "/home/ubuntu/mlops-assignment-e2e-ml-pipeline/runs/run4/metrics.json"
+}

@@ -1,0 +1,32 @@
+diff --git a/astropy/timeseries/core.py b/astropy/timeseries/core.py
+index c279f35f8..d2521a0a8 100644
+--- a/astropy/timeseries/core.py
++++ b/astropy/timeseries/core.py
+@@ -67,18 +67,20 @@ class BaseTimeSeries(QTable):
+                 required_columns = self._required_columns
+ 
+             plural = 's' if len(required_columns) > 1 else ''
++            actual_columns = self.colnames[:len(required_columns)]
+ 
+             if not self._required_columns_relax and len(self.colnames) == 0:
+ 
+-                raise ValueError("{} object is invalid - expected '{}' "
+-                                 "as the first column{} but time series has no columns"
+-                                 .format(self.__class__.__name__, required_columns[0], plural))
++                raise ValueError(f"{self.__class__.__name__} object is invalid - "
++                                 f"expected " + ", ".join([f"'{c}'" for c in required_columns]) +
++                                 f" as the first column{plural} but time series has no columns")
+ 
+-            elif self.colnames[:len(required_columns)] != required_columns:
++            elif actual_columns != required_columns:
+ 
+-                raise ValueError("{} object is invalid - expected '{}' "
+-                                 "as the first column{} but found '{}'"
+-                                 .format(self.__class__.__name__, required_columns[0], plural, self.colnames[0]))
++                raise ValueError(f"{self.__class__.__name__} object is invalid - "
++                                 f"expected " + ", ".join([f"'{c}'" for c in required_columns]) +
++                                 f" as the first column{plural} but found " +
++                                 ", ".join([f"'{c}'" for c in actual_columns]))
+ 
+             if (self._required_columns_relax
+                     and self._required_columns == self.colnames[:len(self._required_columns)]):

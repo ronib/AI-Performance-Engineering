@@ -1,0 +1,7 @@
+FROM apache/airflow:3.0.2-python3.12
+
+USER root
+RUN apt-get update && apt-get install -y docker.io && rm -rf /var/lib/apt/lists/*
+
+USER airflow
+RUN pip install --no-cache-dir mlflow apache-airflow-providers-docker

@@ -1,0 +1,49 @@
+# --- Secrets -----------------------------------------------------------
+# Never commit. SECRETS.local.md is the local-only vault of course tokens.
+SECRETS.local.md
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# --- Virtual environments (~4.4 GB) ------------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# --- Python ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- Course slide decks (instructor material, not redistributed) -------
+*.pptx
+*.ppt
+
+# --- OS / editor -------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+
+# --- ML / experiment artifacts -----------------------------------------
+wandb/
+mlruns/
+lightning_logs/
+*.ckpt
+*.safetensors
+*.bin
+*.pt
+*.pth

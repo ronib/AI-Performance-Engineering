@@ -1,0 +1,107 @@
+2026-07-07 15:37:06,574 - INFO - Creating container for astropy__astropy-13033...
+2026-07-07 15:37:06,638 - INFO - Container for astropy__astropy-13033 created: 46d3343b675aca33aa50376f8092f2f659e88a5fd50f15f679ac7bdb774da632
+2026-07-07 15:37:06,783 - INFO - Container for astropy__astropy-13033 started: 46d3343b675aca33aa50376f8092f2f659e88a5fd50f15f679ac7bdb774da632
+2026-07-07 15:37:06,783 - INFO - Intermediate patch for astropy__astropy-13033 written to logs/run_evaluation/run1/nebius__moonshotai__Kimi-K2.6/astropy__astropy-13033/patch.diff, now applying to container...
+2026-07-07 15:37:06,868 - INFO - >>>>> Applied Patch:
+Checking patch astropy/timeseries/core.py...
+Applied patch astropy/timeseries/core.py cleanly.
+
+2026-07-07 15:37:07,233 - INFO - Git diff before:
+diff --git a/astropy/timeseries/core.py b/astropy/timeseries/core.py
+index c279f35f8..72923e2e2 100644
+--- a/astropy/timeseries/core.py
++++ b/astropy/timeseries/core.py
+@@ -76,9 +76,36 @@ class BaseTimeSeries(QTable):
+ 
+             elif self.colnames[:len(required_columns)] != required_columns:
+ 
+-                raise ValueError("{} object is invalid - expected '{}' "
+-                                 "as the first column{} but found '{}'"
+-                                 .format(self.__class__.__name__, required_columns[0], plural, self.colnames[0]))
++                if self.colnames[0] != required_columns[0]:
++
++                    raise ValueError("{} object is invalid - expected '{}' "
++                                     "as the first column{} but found '{}'"
++                                     .format(self.__class__.__name__, required_columns[0], plural, self.colnames[0]))
++
++                else:
++
++                    # First column is correct but later required columns are missing
++                    # or not in the expected position
++                    missing = [col for col in required_columns if col not in self.colnames]
++                    if missing:
++                        raise ValueError(
++                            "{} object is invalid - missing required column{}: "
++                            "'{}' (found '{}')".format(
++                                self.__class__.__name__,
++                                's' if len(missing) > 1 else '',
++                                "', '".join(missing),
++                                "', '".join(self.colnames)))
++                    else:
++                        # First required column is correct and all required columns
++                        # are present, but some are not in expected position(s)
++                        for i in range(len(required_columns)):
++                            if self.colnames[i] != required_columns[i]:
++                                raise ValueError(
++                                    "{} object is invalid - expected required column "
++                                    "'{}' at position {} but found '{}'".format(
++                                        self.__class__.__name__,
++                                        required_columns[i], i + 1, self.colnames[i]))
++                                break
+ 
+             if (self._required_columns_relax
+                     and self._required_columns == self.colnames[:len(self._required_columns)]):
+2026-07-07 15:37:07,234 - INFO - Eval script for astropy__astropy-13033 written to logs/run_evaluation/run1/nebius__moonshotai__Kimi-K2.6/astropy__astropy-13033/eval.sh; copying to container...
+2026-07-07 15:37:57,044 - INFO - Test runtime: 49.73 seconds
+2026-07-07 15:37:57,045 - INFO - Test output for astropy__astropy-13033 written to logs/run_evaluation/run1/nebius__moonshotai__Kimi-K2.6/astropy__astropy-13033/test_output.txt
+2026-07-07 15:37:57,100 - INFO - Git diff after:
+diff --git a/astropy/timeseries/core.py b/astropy/timeseries/core.py
+index c279f35f8..72923e2e2 100644
+--- a/astropy/timeseries/core.py
++++ b/astropy/timeseries/core.py
+@@ -76,9 +76,36 @@ class BaseTimeSeries(QTable):
+ 
+             elif self.colnames[:len(required_columns)] != required_columns:
+ 
+-                raise ValueError("{} object is invalid - expected '{}' "
+-                                 "as the first column{} but found '{}'"
+-                                 .format(self.__class__.__name__, required_columns[0], plural, self.colnames[0]))
++                if self.colnames[0] != required_columns[0]:
++
++                    raise ValueError("{} object is invalid - expected '{}' "
++                                     "as the first column{} but found '{}'"
++                                     .format(self.__class__.__name__, required_columns[0], plural, self.colnames[0]))
++
++                else:
++
++                    # First column is correct but later required columns are missing
++                    # or not in the expected position
++                    missing = [col for col in required_columns if col not in self.colnames]
++                    if missing:
++                        raise ValueError(
++                            "{} object is invalid - missing required column{}: "
++                            "'{}' (found '{}')".format(
++                                self.__class__.__name__,
++                                's' if len(missing) > 1 else '',
++                                "', '".join(missing),
++                                "', '".join(self.colnames)))
++                    else:
++                        # First required column is correct and all required columns
++                        # are present, but some are not in expected position(s)
++                        for i in range(len(required_columns)):
++                            if self.colnames[i] != required_columns[i]:
++                                raise ValueError(
++                                    "{} object is invalid - expected required column "
++                                    "'{}' at position {} but found '{}'".format(
++                                        self.__class__.__name__,
++                                        required_columns[i], i + 1, self.colnames[i]))
++                                break
+ 
+             if (self._required_columns_relax
+                     and self._required_columns == self.colnames[:len(self._required_columns)]):
+2026-07-07 15:37:57,100 - INFO - Grading answer for astropy__astropy-13033...
+2026-07-07 15:37:57,105 - INFO - report: {'astropy__astropy-13033': {'patch_is_None': False, 'patch_exists': True, 'patch_successfully_applied': True, 'resolved': False, 'tests_status': {'FAIL_TO_PASS': {'success': [], 'failure': ['astropy/timeseries/tests/test_sampled.py::test_required_columns']}, 'PASS_TO_PASS': {'success': ['astropy/timeseries/tests/test_sampled.py::test_empty_initialization', 'astropy/timeseries/tests/test_sampled.py::test_empty_initialization_invalid', 'astropy/timeseries/tests/test_sampled.py::test_initialize_only_time', 'astropy/timeseries/tests/test_sampled.py::test_initialization_with_data', 'astropy/timeseries/tests/test_sampled.py::test_initialize_only_data', 'astropy/timeseries/tests/test_sampled.py::test_initialization_with_table', 'astropy/timeseries/tests/test_sampled.py::test_initialization_missing_time_delta', 'astropy/timeseries/tests/test_sampled.py::test_initialization_invalid_time_and_time_start', 'astropy/timeseries/tests/test_sampled.py::test_initialization_invalid_time_delta', 'astropy/timeseries/tests/test_sampled.py::test_initialization_with_time_in_data', 'astropy/timeseries/tests/test_sampled.py::test_initialization_n_samples', 'astropy/timeseries/tests/test_sampled.py::test_initialization_length_mismatch', 'astropy/timeseries/tests/test_sampled.py::test_initialization_invalid_both_time_and_time_delta', 'astropy/timeseries/tests/test_sampled.py::test_fold', 'astropy/timeseries/tests/test_sampled.py::test_fold_invalid_options', 'astropy/timeseries/tests/test_sampled.py::test_read_time_missing', 'astropy/timeseries/tests/test_sampled.py::test_read_time_wrong', 'astropy/timeseries/tests/test_sampled.py::test_read', 'astropy/timeseries/tests/test_sampled.py::test_periodogram[BoxLeastSquares]', 'astropy/timeseries/tests/test_sampled.py::test_periodogram[LombScargle]'], 'failure': []}, 'FAIL_TO_FAIL': {'success': [], 'failure': []}, 'PASS_TO_FAIL': {'success': [], 'failure': []}}}}
+Result for astropy__astropy-13033: resolved: False
+2026-07-07 15:37:57,105 - INFO - Attempting to stop container sweb.eval.astropy__astropy-13033.run1...
+2026-07-07 15:38:12,284 - INFO - Attempting to remove container sweb.eval.astropy__astropy-13033.run1...
+2026-07-07 15:38:12,320 - INFO - Container sweb.eval.astropy__astropy-13033.run1 removed.

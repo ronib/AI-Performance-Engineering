@@ -1,0 +1,10 @@
+{
+  "run_id": "run1",
+  "split": "test",
+  "subset": "verified",
+  "workers": 5,
+  "model": "nebius/moonshotai/Kimi-K2.6",
+  "task_slice": "0:3",
+  "cost_limit": "0",
+  "created_at": "2026-07-07T15:27:46.933736Z"
+}

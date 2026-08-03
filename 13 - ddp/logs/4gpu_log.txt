@@ -1,0 +1,1748 @@
+[33mTailing logs of job 1 on cluster 'ddp4'...[0m
+[2m├── [0m[2mWaiting for task resources on 4 nodes.[0m
+[2m└── [0mJob started. Streaming logs... [2m(Ctrl-C to exit log streaming; job will not be killed)[0m
+[36m(setup pid=3858)[0m Setup complete
+[36m(setup pid=3858)[0m Thu Jul 23 00:52:48 2026       
+[36m(setup pid=3858)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3858)[0m | NVIDIA-SMI 580.159.04             Driver Version: 580.159.04     CUDA Version: 13.1     |
+[36m(setup pid=3858)[0m +-----------------------------------------+------------------------+----------------------+
+[36m(setup pid=3858)[0m | GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+[36m(setup pid=3858)[0m | Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+[36m(setup pid=3858)[0m |                                         |                        |               MIG M. |
+[36m(setup pid=3858)[0m |=========================================+========================+======================|
+[36m(setup pid=3858)[0m |   0  NVIDIA H100 80GB HBM3          On  |   00000000:8D:00.0 Off |                    0 |
+[36m(setup pid=3858)[0m | N/A   29C    P0             70W /  700W |       0MiB /  81559MiB |      0%      Default |
+[36m(setup pid=3858)[0m |                                         |                        |             Disabled |
+[36m(setup pid=3858)[0m +-----------------------------------------+------------------------+----------------------+
+[36m(setup pid=3858)[0m 
+[36m(setup pid=3858)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3858)[0m | Processes:                                                                              |
+[36m(setup pid=3858)[0m |  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+[36m(setup pid=3858)[0m |        ID   ID                                                               Usage      |
+[36m(setup pid=3858)[0m |=========================================================================================|
+[36m(setup pid=3858)[0m |  No running processes found                                                             |
+[36m(setup pid=3858)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3427, ip=10.31.7.250)[0m Setup complete
+[36m(setup pid=3427, ip=10.31.7.250)[0m Thu Jul 23 00:52:49 2026       
+[36m(setup pid=3427, ip=10.31.7.250)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3427, ip=10.31.7.250)[0m | NVIDIA-SMI 580.159.04             Driver Version: 580.159.04     CUDA Version: 13.1     |
+[36m(setup pid=3427, ip=10.31.7.250)[0m +-----------------------------------------+------------------------+----------------------+
+[36m(setup pid=3427, ip=10.31.7.250)[0m | GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+[36m(setup pid=3427, ip=10.31.7.250)[0m | Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+[36m(setup pid=3427, ip=10.31.7.250)[0m |                                         |                        |               MIG M. |
+[36m(setup pid=3427, ip=10.31.7.250)[0m |=========================================+========================+======================|
+[36m(setup pid=3427, ip=10.31.7.250)[0m |   0  NVIDIA H100 80GB HBM3          On  |   00000000:8D:00.0 Off |                    0 |
+[36m(setup pid=3427, ip=10.31.7.250)[0m | N/A   32C    P0             70W /  700W |       0MiB /  81559MiB |      0%      Default |
+[36m(setup pid=3427, ip=10.31.7.250)[0m |                                         |                        |             Disabled |
+[36m(setup pid=3427, ip=10.31.7.250)[0m +-----------------------------------------+------------------------+----------------------+
+[36m(setup pid=3427, ip=10.31.7.250)[0m 
+[36m(setup pid=3427, ip=10.31.7.250)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3427, ip=10.31.7.250)[0m | Processes:                                                                              |
+[36m(setup pid=3427, ip=10.31.7.250)[0m |  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+[36m(setup pid=3427, ip=10.31.7.250)[0m |        ID   ID                                                               Usage      |
+[36m(setup pid=3427, ip=10.31.7.250)[0m |=========================================================================================|
+[36m(setup pid=3427, ip=10.31.7.250)[0m |  No running processes found                                                             |
+[36m(setup pid=3427, ip=10.31.7.250)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3649, ip=10.24.33.49)[0m Setup complete
+[36m(setup pid=3649, ip=10.24.33.49)[0m Thu Jul 23 00:52:49 2026       
+[36m(setup pid=3649, ip=10.24.33.49)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3649, ip=10.24.33.49)[0m | NVIDIA-SMI 580.159.04             Driver Version: 580.159.04     CUDA Version: 13.1     |
+[36m(setup pid=3649, ip=10.24.33.49)[0m +-----------------------------------------+------------------------+----------------------+
+[36m(setup pid=3649, ip=10.24.33.49)[0m | GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+[36m(setup pid=3649, ip=10.24.33.49)[0m | Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+[36m(setup pid=3649, ip=10.24.33.49)[0m |                                         |                        |               MIG M. |
+[36m(setup pid=3649, ip=10.24.33.49)[0m |=========================================+========================+======================|
+[36m(setup pid=3649, ip=10.24.33.49)[0m |   0  NVIDIA H100 80GB HBM3          On  |   00000000:8D:00.0 Off |                    0 |
+[36m(setup pid=3649, ip=10.24.33.49)[0m | N/A   34C    P0             69W /  700W |       0MiB /  81559MiB |      0%      Default |
+[36m(setup pid=3649, ip=10.24.33.49)[0m |                                         |                        |             Disabled |
+[36m(setup pid=3649, ip=10.24.33.49)[0m +-----------------------------------------+------------------------+----------------------+
+[36m(setup pid=3649, ip=10.24.33.49)[0m 
+[36m(setup pid=3649, ip=10.24.33.49)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3649, ip=10.24.33.49)[0m | Processes:                                                                              |
+[36m(setup pid=3649, ip=10.24.33.49)[0m |  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+[36m(setup pid=3649, ip=10.24.33.49)[0m |        ID   ID                                                               Usage      |
+[36m(setup pid=3649, ip=10.24.33.49)[0m |=========================================================================================|
+[36m(setup pid=3649, ip=10.24.33.49)[0m |  No running processes found                                                             |
+[36m(setup pid=3649, ip=10.24.33.49)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3449, ip=10.12.2.37)[0m Setup complete
+[36m(setup pid=3449, ip=10.12.2.37)[0m Thu Jul 23 00:52:50 2026       
+[36m(setup pid=3449, ip=10.12.2.37)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3449, ip=10.12.2.37)[0m | NVIDIA-SMI 580.159.04             Driver Version: 580.159.04     CUDA Version: 13.1     |
+[36m(setup pid=3449, ip=10.12.2.37)[0m +-----------------------------------------+------------------------+----------------------+
+[36m(setup pid=3449, ip=10.12.2.37)[0m | GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+[36m(setup pid=3449, ip=10.12.2.37)[0m | Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+[36m(setup pid=3449, ip=10.12.2.37)[0m |                                         |                        |               MIG M. |
+[36m(setup pid=3449, ip=10.12.2.37)[0m |=========================================+========================+======================|
+[36m(setup pid=3449, ip=10.12.2.37)[0m |   0  NVIDIA H100 80GB HBM3          On  |   00000000:8D:00.0 Off |                    0 |
+[36m(setup pid=3449, ip=10.12.2.37)[0m | N/A   40C    P0             71W /  700W |       0MiB /  81559MiB |      0%      Default |
+[36m(setup pid=3449, ip=10.12.2.37)[0m |                                         |                        |             Disabled |
+[36m(setup pid=3449, ip=10.12.2.37)[0m +-----------------------------------------+------------------------+----------------------+
+[36m(setup pid=3449, ip=10.12.2.37)[0m 
+[36m(setup pid=3449, ip=10.12.2.37)[0m +-----------------------------------------------------------------------------------------+
+[36m(setup pid=3449, ip=10.12.2.37)[0m | Processes:                                                                              |
+[36m(setup pid=3449, ip=10.12.2.37)[0m |  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+[36m(setup pid=3449, ip=10.12.2.37)[0m |        ID   ID                                                               Usage      |
+[36m(setup pid=3449, ip=10.12.2.37)[0m |=========================================================================================|
+[36m(setup pid=3449, ip=10.12.2.37)[0m |  No running processes found                                                             |
+[36m(setup pid=3449, ip=10.12.2.37)[0m +-----------------------------------------------------------------------------------------+
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ++ echo '10.2.17.186
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 10.12.2.37
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 10.24.33.49
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 10.31.7.250'
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ++ head -n 1
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m + MASTER_ADDR=10.2.17.186
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m + MASTER_PORT=29500
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m + echo SKYPILOT_NODE_RANK=3
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m SKYPILOT_NODE_RANK=3
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m + echo SKYPILOT_NUM_NODES=4
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m SKYPILOT_NUM_NODES=4
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m + echo SKYPILOT_NUM_GPUS_PER_NODE=1
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m SKYPILOT_NUM_GPUS_PER_NODE=1
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m + echo SKYPILOT_NODE_IPS:
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m SKYPILOT_NODE_IPS:
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m + echo '10.2.17.186
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 10.12.2.37
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 10.24.33.49
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 10.31.7.250'
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 10.2.17.186
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 10.12.2.37
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 10.24.33.49
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 10.31.7.250
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m + echo MASTER_ADDR=10.2.17.186
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m MASTER_ADDR=10.2.17.186
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ++ pwd
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m + echo PWD=/root/sky_workdir
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m PWD=/root/sky_workdir
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m + test -f train.py
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m + torchrun --nproc_per_node=1 --nnodes=4 --node_rank=3 --master_addr=10.2.17.186 --master_port=29500 train.py
+[36m(head, rank=0, pid=3858)[0m ++ echo '10.2.17.186
+[36m(head, rank=0, pid=3858)[0m 10.12.2.37
+[36m(head, rank=0, pid=3858)[0m 10.24.33.49
+[36m(head, rank=0, pid=3858)[0m 10.31.7.250'
+[36m(head, rank=0, pid=3858)[0m ++ head -n 1
+[36m(head, rank=0, pid=3858)[0m + MASTER_ADDR=10.2.17.186
+[36m(head, rank=0, pid=3858)[0m + MASTER_PORT=29500
+[36m(head, rank=0, pid=3858)[0m + echo SKYPILOT_NODE_RANK=0
+[36m(head, rank=0, pid=3858)[0m SKYPILOT_NODE_RANK=0
+[36m(head, rank=0, pid=3858)[0m + echo SKYPILOT_NUM_NODES=4
+[36m(head, rank=0, pid=3858)[0m SKYPILOT_NUM_NODES=4
+[36m(head, rank=0, pid=3858)[0m + echo SKYPILOT_NUM_GPUS_PER_NODE=1
+[36m(head, rank=0, pid=3858)[0m SKYPILOT_NUM_GPUS_PER_NODE=1
+[36m(head, rank=0, pid=3858)[0m + echo SKYPILOT_NODE_IPS:
+[36m(head, rank=0, pid=3858)[0m SKYPILOT_NODE_IPS:
+[36m(head, rank=0, pid=3858)[0m + echo '10.2.17.186
+[36m(head, rank=0, pid=3858)[0m 10.12.2.37
+[36m(head, rank=0, pid=3858)[0m 10.24.33.49
+[36m(head, rank=0, pid=3858)[0m 10.31.7.250'
+[36m(head, rank=0, pid=3858)[0m 10.2.17.186
+[36m(head, rank=0, pid=3858)[0m 10.12.2.37
+[36m(head, rank=0, pid=3858)[0m 10.24.33.49
+[36m(head, rank=0, pid=3858)[0m 10.31.7.250
+[36m(head, rank=0, pid=3858)[0m + echo MASTER_ADDR=10.2.17.186
+[36m(head, rank=0, pid=3858)[0m MASTER_ADDR=10.2.17.186
+[36m(head, rank=0, pid=3858)[0m ++ pwd
+[36m(head, rank=0, pid=3858)[0m + echo PWD=/root/sky_workdir
+[36m(head, rank=0, pid=3858)[0m PWD=/root/sky_workdir
+[36m(head, rank=0, pid=3858)[0m + test -f train.py
+[36m(head, rank=0, pid=3858)[0m + torchrun --nproc_per_node=1 --nnodes=4 --node_rank=0 --master_addr=10.2.17.186 --master_port=29500 train.py
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ++ echo '10.2.17.186
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 10.12.2.37
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 10.24.33.49
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 10.31.7.250'
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ++ head -n 1
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m + MASTER_ADDR=10.2.17.186
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m + MASTER_PORT=29500
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m + echo SKYPILOT_NODE_RANK=2
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m SKYPILOT_NODE_RANK=2
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m + echo SKYPILOT_NUM_NODES=4
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m SKYPILOT_NUM_NODES=4
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m + echo SKYPILOT_NUM_GPUS_PER_NODE=1
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m SKYPILOT_NUM_GPUS_PER_NODE=1
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m + echo SKYPILOT_NODE_IPS:
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m SKYPILOT_NODE_IPS:
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m + echo '10.2.17.186
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 10.12.2.37
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 10.24.33.49
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 10.31.7.250'
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 10.2.17.186
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 10.12.2.37
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 10.24.33.49
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 10.31.7.250
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m + echo MASTER_ADDR=10.2.17.186
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m MASTER_ADDR=10.2.17.186
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ++ pwd
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m + echo PWD=/root/sky_workdir
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m PWD=/root/sky_workdir
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m + test -f train.py
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m + torchrun --nproc_per_node=1 --nnodes=4 --node_rank=2 --master_addr=10.2.17.186 --master_port=29500 train.py
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ++ echo '10.2.17.186
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 10.12.2.37
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 10.24.33.49
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 10.31.7.250'
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ++ head -n 1
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m + MASTER_ADDR=10.2.17.186
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m + MASTER_PORT=29500
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m + echo SKYPILOT_NODE_RANK=1
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m SKYPILOT_NODE_RANK=1
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m + echo SKYPILOT_NUM_NODES=4
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m SKYPILOT_NUM_NODES=4
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m + echo SKYPILOT_NUM_GPUS_PER_NODE=1
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m SKYPILOT_NUM_GPUS_PER_NODE=1
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m + echo SKYPILOT_NODE_IPS:
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m SKYPILOT_NODE_IPS:
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m + echo '10.2.17.186
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 10.12.2.37
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 10.24.33.49
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 10.31.7.250'
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 10.2.17.186
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 10.12.2.37
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 10.24.33.49
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 10.31.7.250
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m + echo MASTER_ADDR=10.2.17.186
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m MASTER_ADDR=10.2.17.186
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ++ pwd
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m + echo PWD=/root/sky_workdir
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m PWD=/root/sky_workdir
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m + test -f train.py
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m + torchrun --nproc_per_node=1 --nnodes=4 --node_rank=1 --master_addr=10.2.17.186 --master_port=29500 train.py
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m /usr/local/lib/python3.12/dist-packages/torch/library.py:356: UserWarning: Warning only once for all operators,  other operators may also be overridden.
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m   Overriding a previously registered kernel for the same operator and the same dispatch key
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m   operator: flash_attn::_flash_attn_backward(Tensor dout, Tensor q, Tensor k, Tensor v, Tensor out, Tensor softmax_lse, Tensor(a6!)? dq, Tensor(a7!)? dk, Tensor(a8!)? dv, float dropout_p, float softmax_scale, bool causal, SymInt window_size_left, SymInt window_size_right, float softcap, Tensor? alibi_slopes, bool deterministic, Tensor? rng_state=None) -> Tensor
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m     registered at /usr/local/lib/python3.12/dist-packages/torch/_library/custom_ops.py:922
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m   dispatch key: ADInplaceOrView
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m   previous kernel: no debug info
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m        new kernel: registered at /usr/local/lib/python3.12/dist-packages/torch/_library/custom_ops.py:922 (Triggered internally at /opt/pytorch/pytorch/aten/src/ATen/core/dispatch/OperatorEntry.cpp:208.)
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m   self.m.impl(
+[36m(head, rank=0, pid=3858)[0m /usr/local/lib/python3.12/dist-packages/torch/library.py:356: UserWarning: Warning only once for all operators,  other operators may also be overridden.
+[36m(head, rank=0, pid=3858)[0m   Overriding a previously registered kernel for the same operator and the same dispatch key
+[36m(head, rank=0, pid=3858)[0m   operator: flash_attn::_flash_attn_backward(Tensor dout, Tensor q, Tensor k, Tensor v, Tensor out, Tensor softmax_lse, Tensor(a6!)? dq, Tensor(a7!)? dk, Tensor(a8!)? dv, float dropout_p, float softmax_scale, bool causal, SymInt window_size_left, SymInt window_size_right, float softcap, Tensor? alibi_slopes, bool deterministic, Tensor? rng_state=None) -> Tensor
+[36m(head, rank=0, pid=3858)[0m     registered at /usr/local/lib/python3.12/dist-packages/torch/_library/custom_ops.py:922
+[36m(head, rank=0, pid=3858)[0m   dispatch key: ADInplaceOrView
+[36m(head, rank=0, pid=3858)[0m   previous kernel: no debug info
+[36m(head, rank=0, pid=3858)[0m        new kernel: registered at /usr/local/lib/python3.12/dist-packages/torch/_library/custom_ops.py:922 (Triggered internally at /opt/pytorch/pytorch/aten/src/ATen/core/dispatch/OperatorEntry.cpp:208.)
+[36m(head, rank=0, pid=3858)[0m   self.m.impl(
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m [Rank 3] Loading tokenizer: gpt2
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m /usr/local/lib/python3.12/dist-packages/torch/library.py:356: UserWarning: Warning only once for all operators,  other operators may also be overridden.
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m   Overriding a previously registered kernel for the same operator and the same dispatch key
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m   operator: flash_attn::_flash_attn_backward(Tensor dout, Tensor q, Tensor k, Tensor v, Tensor out, Tensor softmax_lse, Tensor(a6!)? dq, Tensor(a7!)? dk, Tensor(a8!)? dv, float dropout_p, float softmax_scale, bool causal, SymInt window_size_left, SymInt window_size_right, float softcap, Tensor? alibi_slopes, bool deterministic, Tensor? rng_state=None) -> Tensor
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m     registered at /usr/local/lib/python3.12/dist-packages/torch/_library/custom_ops.py:922
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m   dispatch key: ADInplaceOrView
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m   previous kernel: no debug info
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m        new kernel: registered at /usr/local/lib/python3.12/dist-packages/torch/_library/custom_ops.py:922 (Triggered internally at /opt/pytorch/pytorch/aten/src/ATen/core/dispatch/OperatorEntry.cpp:208.)
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m   self.m.impl(
+[36m(head, rank=0, pid=3858)[0m [NCCL] Distributed training initialised
+[36m(head, rank=0, pid=3858)[0m [NCCL] World size: 4
+[36m(head, rank=0, pid=3858)[0m [NCCL] Backend: nccl
+[36m(head, rank=0, pid=3858)[0m [NCCL] Master addr: 10.2.17.186
+[36m(head, rank=0, pid=3858)[0m [NCCL] Master port: 29500
+[36m(head, rank=0, pid=3858)[0m [Rank 0] Loading tokenizer: gpt2
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m /usr/local/lib/python3.12/dist-packages/torch/library.py:356: UserWarning: Warning only once for all operators,  other operators may also be overridden.
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m   Overriding a previously registered kernel for the same operator and the same dispatch key
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m   operator: flash_attn::_flash_attn_backward(Tensor dout, Tensor q, Tensor k, Tensor v, Tensor out, Tensor softmax_lse, Tensor(a6!)? dq, Tensor(a7!)? dk, Tensor(a8!)? dv, float dropout_p, float softmax_scale, bool causal, SymInt window_size_left, SymInt window_size_right, float softcap, Tensor? alibi_slopes, bool deterministic, Tensor? rng_state=None) -> Tensor
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m     registered at /usr/local/lib/python3.12/dist-packages/torch/_library/custom_ops.py:922
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m   dispatch key: ADInplaceOrView
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m   previous kernel: no debug info
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m        new kernel: registered at /usr/local/lib/python3.12/dist-packages/torch/_library/custom_ops.py:922 (Triggered internally at /opt/pytorch/pytorch/aten/src/ATen/core/dispatch/OperatorEntry.cpp:208.)
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m   self.m.impl(
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m [Rank 2] Loading tokenizer: gpt2
+[36m(head, rank=0, pid=3858)[0m Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m [Rank 1] Loading tokenizer: gpt2
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[36m(head, rank=0, pid=3858)[0m [Comm] Trainable parameters: 774,030,080
+[36m(head, rank=0, pid=3858)[0m [Comm] Theoretical grad payload / step (fp32): 3,096,120,320 bytes
+[36m(head, rank=0, pid=3858)[0m [Comm] Theoretical ring all-reduce bytes/GPU/step: 4,644,180,480 bytes
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 699907.22 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 1462646.66 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 1063998.32 examples/s]
+[36m(head, rank=0, pid=3858)[0m 
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 683191.06 examples/s]
+[36m(head, rank=0, pid=3858)[0m 
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 1418381.59 examples/s]
+[36m(head, rank=0, pid=3858)[0m 
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 1122301.67 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 617484.52 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 1299522.86 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 940516.64 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 659955.12 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 1299873.85 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]
+Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 971693.35 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 
+[36m(head, rank=0, pid=3858)[0m 
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:   0%|          | 0/36718 [00:00<?, ? examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:   0%|          | 0/36718 [00:00<?, ? examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:   3%|▎         | 1000/36718 [00:00<00:03, 9855.55 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:   0%|          | 0/36718 [00:00<?, ? examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:   3%|▎         | 1000/36718 [00:00<00:03, 9425.93 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:   5%|▌         | 2000/36718 [00:00<00:03, 9877.57 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:   3%|▎         | 1000/36718 [00:00<00:04, 8127.80 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:   5%|▌         | 2000/36718 [00:00<00:04, 8065.08 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:   5%|▌         | 2000/36718 [00:00<00:03, 9313.74 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  11%|█         | 4000/36718 [00:00<00:03, 10836.44 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:   8%|▊         | 3000/36718 [00:00<00:03, 8686.92 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  11%|█         | 4000/36718 [00:00<00:03, 9987.63 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  16%|█▋        | 6000/36718 [00:00<00:02, 11743.95 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  11%|█         | 4000/36718 [00:00<00:03, 8699.64 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  16%|█▋        | 6000/36718 [00:00<00:03, 9493.96 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  16%|█▋        | 6000/36718 [00:00<00:02, 10908.23 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  22%|██▏       | 8000/36718 [00:00<00:02, 10945.79 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  19%|█▉        | 7000/36718 [00:00<00:03, 9041.21 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  27%|██▋       | 10000/36718 [00:00<00:02, 11092.01 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  22%|██▏       | 8000/36718 [00:00<00:03, 9041.77 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  22%|██▏       | 8000/36718 [00:00<00:02, 10278.49 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  25%|██▍       | 9000/36718 [00:01<00:03, 9145.34 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  27%|██▋       | 10000/36718 [00:00<00:02, 10495.00 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  33%|███▎      | 12000/36718 [00:01<00:02, 11094.46 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  27%|██▋       | 10000/36718 [00:01<00:02, 9207.97 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:   0%|          | 0/36718 [00:00<?, ? examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  30%|██▉       | 11000/36718 [00:01<00:02, 9068.09 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  33%|███▎      | 12000/36718 [00:01<00:02, 10514.42 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:   3%|▎         | 1000/36718 [00:00<00:04, 8751.44 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  38%|███▊      | 14000/36718 [00:01<00:02, 11137.34 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:   5%|▌         | 2000/36718 [00:00<00:04, 8662.33 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  33%|███▎      | 12000/36718 [00:01<00:02, 9188.88 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  38%|███▊      | 14000/36718 [00:01<00:02, 10525.08 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:   8%|▊         | 3000/36718 [00:00<00:03, 9198.05 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  44%|████▎     | 16000/36718 [00:01<00:01, 10967.83 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  35%|███▌      | 13000/36718 [00:01<00:02, 9072.84 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  38%|███▊      | 14000/36718 [00:01<00:02, 9253.94 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  44%|████▎     | 16000/36718 [00:01<00:02, 10347.41 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  11%|█         | 4000/36718 [00:00<00:03, 9327.08 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  49%|████▉     | 18000/36718 [00:01<00:01, 10939.57 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  41%|████      | 15000/36718 [00:01<00:02, 9294.94 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  44%|████▎     | 16000/36718 [00:01<00:02, 8850.60 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  49%|████▉     | 18000/36718 [00:01<00:01, 10374.28 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  16%|█▋        | 6000/36718 [00:00<00:02, 10307.60 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  54%|█████▍    | 20000/36718 [00:01<00:01, 11081.42 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  46%|████▋     | 17000/36718 [00:01<00:02, 8770.33 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  22%|██▏       | 8000/36718 [00:00<00:02, 9649.04 examples/s] 
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  60%|█████▉    | 22000/36718 [00:02<00:01, 10923.45 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  49%|████▉     | 18000/36718 [00:02<00:02, 8890.12 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  54%|█████▍    | 20000/36718 [00:01<00:01, 10626.36 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  25%|██▍       | 9000/36718 [00:00<00:02, 9615.07 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  52%|█████▏    | 19000/36718 [00:02<00:01, 9111.87 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  27%|██▋       | 10000/36718 [00:01<00:02, 9657.76 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  65%|██████▌   | 24000/36718 [00:02<00:01, 11313.88 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  54%|█████▍    | 20000/36718 [00:02<00:01, 9045.88 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  60%|█████▉    | 22000/36718 [00:02<00:01, 10369.25 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  30%|██▉       | 11000/36718 [00:01<00:02, 9519.22 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  71%|███████   | 26000/36718 [00:02<00:00, 11422.23 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  57%|█████▋    | 21000/36718 [00:02<00:01, 8893.86 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  65%|██████▌   | 24000/36718 [00:02<00:01, 10740.84 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  60%|█████▉    | 22000/36718 [00:02<00:01, 8789.31 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  35%|███▌      | 13000/36718 [00:01<00:02, 9543.15 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  76%|███████▋  | 28000/36718 [00:02<00:00, 10951.37 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  63%|██████▎   | 23000/36718 [00:02<00:01, 9027.93 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  71%|███████   | 26000/36718 [00:02<00:01, 10687.76 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  41%|████      | 15000/36718 [00:01<00:02, 9811.07 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  44%|████▎     | 16000/36718 [00:01<00:02, 9546.71 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  82%|████████▏ | 30000/36718 [00:02<00:00, 11147.93 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  68%|██████▊   | 25000/36718 [00:02<00:01, 9662.67 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  76%|███████▋  | 28000/36718 [00:02<00:00, 10216.25 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  46%|████▋     | 17000/36718 [00:01<00:02, 9507.58 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  87%|████████▋ | 32000/36718 [00:02<00:00, 10709.75 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  71%|███████   | 26000/36718 [00:02<00:01, 9594.27 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  74%|███████▎  | 27000/36718 [00:02<00:01, 9240.40 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  82%|████████▏ | 30000/36718 [00:02<00:00, 10471.28 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  49%|████▉     | 18000/36718 [00:01<00:01, 9441.49 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  93%|█████████▎| 34000/36718 [00:03<00:00, 10606.00 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  54%|█████▍    | 20000/36718 [00:02<00:01, 9731.03 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing train dataset:  98%|█████████▊| 36000/36718 [00:03<00:00, 10670.68 examples/s]
+Tokenizing train dataset: 100%|██████████| 36718/36718 [00:03<00:00, 10919.03 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  76%|███████▋  | 28000/36718 [00:03<00:00, 8966.46 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  87%|████████▋ | 32000/36718 [00:03<00:00, 10148.57 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  57%|█████▋    | 21000/36718 [00:02<00:01, 9613.44 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Packing tokens into 512-token blocks:   0%|          | 0/23767 [00:00<?, ? examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  82%|████████▏ | 30000/36718 [00:03<00:00, 9275.87 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Packing tokens into 512-token blocks:   8%|▊         | 2000/23767 [00:00<00:01, 16625.20 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  84%|████████▍ | 31000/36718 [00:03<00:00, 8863.24 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing train dataset:  93%|█████████▎| 34000/36718 [00:03<00:00, 9944.85 examples/s] 
+Tokenizing train dataset:  98%|█████████▊| 36000/36718 [00:03<00:00, 10051.54 examples/s]
+Tokenizing train dataset: 100%|██████████| 36718/36718 [00:03<00:00, 10301.56 examples/s]
+[36m(head, rank=0, pid=3858)[0m 
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  60%|█████▉    | 22000/36718 [00:02<00:01, 9537.60 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Packing tokens into 512-token blocks:  17%|█▋        | 4000/23767 [00:00<00:01, 17484.74 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  87%|████████▋ | 32000/36718 [00:03<00:00, 8738.10 examples/s]
+[36m(head, rank=0, pid=3858)[0m Packing tokens into 512-token blocks:   0%|          | 0/23767 [00:00<?, ? examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  65%|██████▌   | 24000/36718 [00:02<00:01, 9958.03 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Packing tokens into 512-token blocks:  25%|██▌       | 6000/23767 [00:00<00:01, 16803.89 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  90%|████████▉ | 33000/36718 [00:03<00:00, 8612.52 examples/s]
+[36m(head, rank=0, pid=3858)[0m Packing tokens into 512-token blocks:   8%|▊         | 2000/23767 [00:00<00:01, 16435.55 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  71%|███████   | 26000/36718 [00:02<00:01, 10035.65 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Packing tokens into 512-token blocks:  34%|███▎      | 8000/23767 [00:00<00:00, 16795.36 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  93%|█████████▎| 34000/36718 [00:03<00:00, 8542.10 examples/s]
+[36m(head, rank=0, pid=3858)[0m Packing tokens into 512-token blocks:  17%|█▋        | 4000/23767 [00:00<00:01, 17111.07 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  74%|███████▎  | 27000/36718 [00:02<00:01, 9663.76 examples/s] 
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Packing tokens into 512-token blocks:  42%|████▏     | 10000/23767 [00:00<00:00, 16755.55 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  95%|█████████▌| 35000/36718 [00:03<00:00, 8702.73 examples/s]
+[36m(head, rank=0, pid=3858)[0m Packing tokens into 512-token blocks:  25%|██▌       | 6000/23767 [00:00<00:01, 16325.69 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing train dataset:  98%|█████████▊| 36000/36718 [00:04<00:00, 8542.81 examples/s]
+Tokenizing train dataset: 100%|██████████| 36718/36718 [00:04<00:00, 8941.86 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  76%|███████▋  | 28000/36718 [00:02<00:00, 9476.91 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Packing tokens into 512-token blocks:   0%|          | 0/23767 [00:00<?, ? examples/s]
+[36m(head, rank=0, pid=3858)[0m Packing tokens into 512-token blocks:  34%|███▎      | 8000/23767 [00:00<00:00, 16347.36 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  82%|████████▏ | 30000/36718 [00:03<00:00, 9800.94 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Packing tokens into 512-token blocks:  50%|█████     | 12000/23767 [00:00<00:00, 16465.11 examples/s]
+[36m(head, rank=0, pid=3858)[0m Packing tokens into 512-token blocks:  42%|████▏     | 10000/23767 [00:00<00:00, 15801.88 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Packing tokens into 512-token blocks:   8%|▊         | 2000/23767 [00:00<00:01, 13514.58 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  84%|████████▍ | 31000/36718 [00:03<00:00, 9381.61 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Packing tokens into 512-token blocks:  59%|█████▉    | 14000/23767 [00:01<00:00, 11486.53 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Packing tokens into 512-token blocks:  17%|█▋        | 4000/23767 [00:00<00:01, 14291.08 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  87%|████████▋ | 32000/36718 [00:03<00:00, 9317.05 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Packing tokens into 512-token blocks:  72%|███████▏  | 17000/23767 [00:01<00:00, 13359.52 examples/s]
+[36m(head, rank=0, pid=3858)[0m Packing tokens into 512-token blocks:  50%|█████     | 12000/23767 [00:00<00:00, 15759.24 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  90%|████████▉ | 33000/36718 [00:03<00:00, 9220.30 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Packing tokens into 512-token blocks:  80%|███████▉  | 19000/23767 [00:01<00:00, 14161.55 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Packing tokens into 512-token blocks:  25%|██▌       | 6000/23767 [00:00<00:01, 13730.02 examples/s]
+[36m(head, rank=0, pid=3858)[0m Packing tokens into 512-token blocks:  59%|█████▉    | 14000/23767 [00:01<00:00, 10756.84 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  93%|█████████▎| 34000/36718 [00:03<00:00, 9143.91 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Packing tokens into 512-token blocks:  88%|████████▊ | 21000/23767 [00:01<00:00, 14664.59 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Packing tokens into 512-token blocks:  34%|███▎      | 8000/23767 [00:00<00:01, 13625.97 examples/s]
+[36m(head, rank=0, pid=3858)[0m Packing tokens into 512-token blocks:  67%|██████▋   | 16000/23767 [00:01<00:00, 12261.48 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  95%|█████████▌| 35000/36718 [00:03<00:00, 9344.38 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Packing tokens into 512-token blocks:  97%|█████████▋| 23000/23767 [00:01<00:00, 15088.98 examples/s]
+Packing tokens into 512-token blocks: 100%|██████████| 23767/23767 [00:01<00:00, 14924.06 examples/s]
+[36m(head, rank=0, pid=3858)[0m Packing tokens into 512-token blocks:  76%|███████▌  | 18000/23767 [00:01<00:00, 12969.93 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing train dataset:  98%|█████████▊| 36000/36718 [00:03<00:00, 9153.11 examples/s]
+Tokenizing train dataset: 100%|██████████| 36718/36718 [00:03<00:00, 9510.05 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Packing tokens into 512-token blocks:  42%|████▏     | 10000/23767 [00:00<00:01, 13580.64 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Packing tokens into 512-token blocks:   0%|          | 0/23767 [00:00<?, ? examples/s]
+[36m(head, rank=0, pid=3858)[0m Packing tokens into 512-token blocks:  84%|████████▍ | 20000/23767 [00:01<00:00, 13873.84 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Packing tokens into 512-token blocks:   8%|▊         | 2000/23767 [00:00<00:01, 14408.41 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 
+[36m(head, rank=0, pid=3858)[0m Packing tokens into 512-token blocks:  93%|█████████▎| 22000/23767 [00:01<00:00, 14260.64 examples/s]
+Packing tokens into 512-token blocks: 100%|██████████| 23767/23767 [00:01<00:00, 14506.45 examples/s]
+Packing tokens into 512-token blocks: 100%|██████████| 23767/23767 [00:01<00:00, 14179.97 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing validation dataset:   0%|          | 0/3760 [00:00<?, ? examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Packing tokens into 512-token blocks:  50%|█████     | 12000/23767 [00:00<00:00, 13364.29 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Packing tokens into 512-token blocks:  17%|█▋        | 4000/23767 [00:00<00:01, 15071.66 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Packing tokens into 512-token blocks:  25%|██▌       | 6000/23767 [00:00<00:01, 14533.00 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Tokenizing validation dataset:  53%|█████▎    | 2000/3760 [00:00<00:00, 10801.49 examples/s]
+Tokenizing validation dataset: 100%|██████████| 3760/3760 [00:00<00:00, 10508.85 examples/s]
+Tokenizing validation dataset: 100%|██████████| 3760/3760 [00:00<00:00, 10493.93 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m 
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Packing tokens into 512-token blocks:  59%|█████▉    | 14000/23767 [00:01<00:01, 9084.42 examples/s] 
+[36m(head, rank=0, pid=3858)[0m 
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Packing validation tokens into 512-token blocks:   0%|          | 0/2461 [00:00<?, ? examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Packing tokens into 512-token blocks:  67%|██████▋   | 16000/23767 [00:01<00:00, 10451.52 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Packing tokens into 512-token blocks:  34%|███▎      | 8000/23767 [00:00<00:01, 14480.31 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m Packing validation tokens into 512-token blocks:  81%|████████▏ | 2000/2461 [00:00<00:00, 16320.28 examples/s]
+Packing validation tokens into 512-token blocks: 100%|██████████| 2461/2461 [00:00<00:00, 16135.95 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m [transformers] warmup_ratio is deprecated and will be removed in v5.2. Use `warmup_steps` instead.
+[36m(head, rank=0, pid=3858)[0m Tokenizing validation dataset:   0%|          | 0/3760 [00:00<?, ? examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Packing tokens into 512-token blocks:  42%|████▏     | 10000/23767 [00:00<00:00, 14547.48 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Packing tokens into 512-token blocks:  76%|███████▌  | 18000/23767 [00:01<00:00, 11113.20 examples/s]
+[36m(head, rank=0, pid=3858)[0m Tokenizing validation dataset:  53%|█████▎    | 2000/3760 [00:00<00:00, 10563.06 examples/s]
+Tokenizing validation dataset: 100%|██████████| 3760/3760 [00:00<00:00, 10244.52 examples/s]
+Tokenizing validation dataset: 100%|██████████| 3760/3760 [00:00<00:00, 10236.48 examples/s]
+[36m(head, rank=0, pid=3858)[0m 
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Packing tokens into 512-token blocks:  84%|████████▍ | 20000/23767 [00:01<00:00, 11872.87 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Packing tokens into 512-token blocks:  93%|█████████▎| 22000/23767 [00:01<00:00, 12281.41 examples/s]
+Packing tokens into 512-token blocks: 100%|██████████| 23767/23767 [00:01<00:00, 12689.00 examples/s]
+Packing tokens into 512-token blocks: 100%|██████████| 23767/23767 [00:01<00:00, 12131.16 examples/s]
+[36m(head, rank=0, pid=3858)[0m Packing validation tokens into 512-token blocks:   0%|          | 0/2461 [00:00<?, ? examples/s]
+Packing validation tokens into 512-token blocks:  81%|████████▏ | 2000/2461 [00:00<00:00, 15394.62 examples/s]
+Packing validation tokens into 512-token blocks: 100%|██████████| 2461/2461 [00:00<00:00, 15299.56 examples/s]
+[36m(head, rank=0, pid=3858)[0m [transformers] warmup_ratio is deprecated and will be removed in v5.2. Use `warmup_steps` instead.
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Packing tokens into 512-token blocks:  50%|█████     | 12000/23767 [00:00<00:00, 14366.34 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Packing tokens into 512-token blocks:  59%|█████▉    | 14000/23767 [00:01<00:00, 10023.61 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO cudaDriverVersion 13010
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO NCCL version 2.28.9+cuda13.0
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO cudaDriverVersion 13010
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO NCCL version 2.28.9+cuda13.0
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Packing tokens into 512-token blocks:  67%|██████▋   | 16000/23767 [00:01<00:00, 11428.08 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing validation dataset:   0%|          | 0/3760 [00:00<?, ? examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Packing tokens into 512-token blocks:  76%|███████▌  | 18000/23767 [00:01<00:00, 11898.70 examples/s]
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO NET/Plugin: Loaded net plugin NCCL RDMA Plugin v11 (v11)
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO NET/Plugin: Loaded collnet plugin SHARP (v11)
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Successfully loaded external network plugin /opt/hpcx/nccl_rdma_sharp_plugin/lib/libnccl-net.so
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Plugin Path : /opt/hpcx/nccl_rdma_sharp_plugin/lib/libnccl-net.so
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO P2P plugin v11 IBext_v11
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO NET/IB : No device found.
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:10.31.7.250<0>
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Failed to initialize NET plugin IBext_v11
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO NET/IB : No device found.
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:10.31.7.250<0>
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Failed to initialize NET plugin IB
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO NET/Socket : Using [0]eth0:10.31.7.250<0>
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Initialized NET plugin Socket
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Assigned NET plugin Socket to comm
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Using network Socket
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO ncclCommInitRankConfig comm 0x491c28e0 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId 8d000 commId 0xe65854c5713d0fb9 - Init START
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO NET/Plugin: Loaded net plugin NCCL RDMA Plugin v11 (v11)
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO NET/Plugin: Loaded collnet plugin SHARP (v11)
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Successfully loaded external network plugin /opt/hpcx/nccl_rdma_sharp_plugin/lib/libnccl-net.so
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Plugin Path : /opt/hpcx/nccl_rdma_sharp_plugin/lib/libnccl-net.so
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO P2P plugin v11 IBext_v11
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO NET/IB : No device found.
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:10.2.17.186<0>
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Failed to initialize NET plugin IBext_v11
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO NET/IB : No device found.
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:10.2.17.186<0>
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Failed to initialize NET plugin IB
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO NET/Socket : Using [0]eth0:10.2.17.186<0>
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Initialized NET plugin Socket
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Assigned NET plugin Socket to comm
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Using network Socket
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO ncclCommInitRankConfig comm 0x2c7a1020 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 8d000 commId 0xe65854c5713d0fb9 - Init START
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing validation dataset:  27%|██▋       | 1000/3760 [00:00<00:00, 9538.54 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Packing tokens into 512-token blocks:  84%|████████▍ | 20000/23767 [00:01<00:00, 12571.58 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing validation dataset:  53%|█████▎    | 2000/3760 [00:00<00:00, 8929.56 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Packing tokens into 512-token blocks:  93%|█████████▎| 22000/23767 [00:01<00:00, 12960.00 examples/s]
+Packing tokens into 512-token blocks: 100%|██████████| 23767/23767 [00:01<00:00, 13260.08 examples/s]
+Packing tokens into 512-token blocks: 100%|██████████| 23767/23767 [00:01<00:00, 12927.71 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Tokenizing validation dataset:  80%|███████▉  | 3000/3760 [00:00<00:00, 8695.42 examples/s]
+Tokenizing validation dataset: 100%|██████████| 3760/3760 [00:00<00:00, 8771.68 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m 
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Packing validation tokens into 512-token blocks:   0%|          | 0/2461 [00:00<?, ? examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m Packing validation tokens into 512-token blocks:  81%|████████▏ | 2000/2461 [00:00<00:00, 13229.07 examples/s]
+Packing validation tokens into 512-token blocks: 100%|██████████| 2461/2461 [00:00<00:00, 13146.26 examples/s]
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m [transformers] warmup_ratio is deprecated and will be removed in v5.2. Use `warmup_steps` instead.
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO cudaDriverVersion 13010
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO NCCL version 2.28.9+cuda13.0
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing validation dataset:   0%|          | 0/3760 [00:00<?, ? examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing validation dataset:  53%|█████▎    | 2000/3760 [00:00<00:00, 9330.23 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Tokenizing validation dataset:  80%|███████▉  | 3000/3760 [00:00<00:00, 9050.52 examples/s]
+Tokenizing validation dataset: 100%|██████████| 3760/3760 [00:00<00:00, 9133.11 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m 
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO NET/Plugin: Loaded net plugin NCCL RDMA Plugin v11 (v11)
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO NET/Plugin: Loaded collnet plugin SHARP (v11)
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Successfully loaded external network plugin /opt/hpcx/nccl_rdma_sharp_plugin/lib/libnccl-net.so
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Plugin Path : /opt/hpcx/nccl_rdma_sharp_plugin/lib/libnccl-net.so
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO P2P plugin v11 IBext_v11
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO NET/IB : No device found.
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:10.12.2.37<0>
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Failed to initialize NET plugin IBext_v11
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO NET/IB : No device found.
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:10.12.2.37<0>
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Failed to initialize NET plugin IB
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO NET/Socket : Using [0]eth0:10.12.2.37<0>
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Initialized NET plugin Socket
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Assigned NET plugin Socket to comm
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Using network Socket
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO ncclCommInitRankConfig comm 0x18f32820 rank 1 nranks 4 cudaDev 0 nvmlDev 0 busId 8d000 commId 0xe65854c5713d0fb9 - Init START
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO RAS client listening socket at ::1<28028>
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m Packing validation tokens into 512-token blocks:   0%|          | 0/2461 [00:00<?, ? examples/s]
+Packing validation tokens into 512-token blocks:  81%|████████▏ | 2000/2461 [00:00<00:00, 14106.51 examples/s]
+Packing validation tokens into 512-token blocks: 100%|██████████| 2461/2461 [00:00<00:00, 13966.22 examples/s]
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m [transformers] warmup_ratio is deprecated and will be removed in v5.2. Use `warmup_steps` instead.
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO ENV/Plugin: Could not find: libnccl-env.so
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO cudaDriverVersion 13010
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO NCCL version 2.28.9+cuda13.0
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO NET/Plugin: Loaded net plugin NCCL RDMA Plugin v11 (v11)
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO NET/Plugin: Loaded collnet plugin SHARP (v11)
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Successfully loaded external network plugin /opt/hpcx/nccl_rdma_sharp_plugin/lib/libnccl-net.so
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Plugin Path : /opt/hpcx/nccl_rdma_sharp_plugin/lib/libnccl-net.so
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO P2P plugin v11 IBext_v11
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO NET/IB : No device found.
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:10.24.33.49<0>
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Failed to initialize NET plugin IBext_v11
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO NET/IB : No device found.
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO NET/IB : Using [RO]; OOB eth0:10.24.33.49<0>
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Failed to initialize NET plugin IB
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO NET/Socket : Using [0]eth0:10.24.33.49<0>
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Initialized NET plugin Socket
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Assigned NET plugin Socket to comm
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Using network Socket
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO ncclCommInitRankConfig comm 0x1d95e5d0 rank 2 nranks 4 cudaDev 0 nvmlDev 0 busId 8d000 commId 0xe65854c5713d0fb9 - Init START
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO RAS client listening socket at ::1<28028>
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-15. (GPU affinity = 0-15 ; CPU affinity = 0-15).
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO comm 0x1d95e5d0 rank 2 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Trees [0] 1/3/-1->2->0 [1] -1/-1/-1->2->1
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO P2P Chunksize set to 131072
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:6649 [0] NCCL INFO [Proxy Service] Device 0 CPU core 4
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:6650 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 6
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO ncclCommInitRankConfig comm 0x1d95e5d0 rank 2 nranks 4 cudaDev 0 nvmlDev 0 busId 8d000 commId 0xe65854c5713d0fb9 - Init COMPLETE
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 2 nranks 4 total 0.31 (kernels 0.28, alloc 0.00, bootstrap 0.02, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.00, rest 0.00)
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:6649 [0] NCCL INFO New proxy recv connection 0 from local rank 0, transport 2
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:6672 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 12
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7aff4400f830
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Channel 00/0 : 1[0] -> 2[0] [receive] via NET/Socket/0
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:6649 [0] NCCL INFO New proxy recv connection 1 from local rank 0, transport 2
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7aff4400f8a8
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Channel 01/0 : 1[0] -> 2[0] [receive] via NET/Socket/0
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:6649 [0] NCCL INFO New proxy send connection 2 from local rank 0, transport 2
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7aff4400f920
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Channel 00/0 : 2[0] -> 3[0] [send] via NET/Socket/0
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:6649 [0] NCCL INFO New proxy send connection 3 from local rank 0, transport 2
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7aff4400f998
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Channel 01/0 : 2[0] -> 3[0] [send] via NET/Socket/0
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO RAS client listening socket at ::1<28028>
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-15. (GPU affinity = 0-15 ; CPU affinity = 0-15).
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO comm 0x491c28e0 rank 3 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] 1/-1/-1->3->-1
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO P2P Chunksize set to 131072
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:7057 [0] NCCL INFO [Proxy Service] Device 0 CPU core 2
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:7058 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 6
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO ncclCommInitRankConfig comm 0x491c28e0 rank 3 nranks 4 cudaDev 0 nvmlDev 0 busId 8d000 commId 0xe65854c5713d0fb9 - Init COMPLETE
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 3 nranks 4 total 1.98 (kernels 0.26, alloc 0.00, bootstrap 1.71, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.00, rest 0.00)
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:7057 [0] NCCL INFO New proxy recv connection 0 from local rank 0, transport 2
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:7059 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 8
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x74c9dc00f570
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Channel 00/0 : 2[0] -> 3[0] [receive] via NET/Socket/0
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:7057 [0] NCCL INFO New proxy recv connection 1 from local rank 0, transport 2
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x74c9dc00f5e8
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Channel 01/0 : 2[0] -> 3[0] [receive] via NET/Socket/0
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:7057 [0] NCCL INFO New proxy send connection 2 from local rank 0, transport 2
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x74c9dc00f660
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Channel 00/0 : 3[0] -> 0[0] [send] via NET/Socket/0
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:7057 [0] NCCL INFO New proxy send connection 3 from local rank 0, transport 2
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x74c9dc00f6d8
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Channel 01/0 : 3[0] -> 0[0] [send] via NET/Socket/0
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-15. (GPU affinity = 0-15 ; CPU affinity = 0-15).
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO comm 0x2c7a1020 rank 0 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Channel 00/02 : 0 1 2 3
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Channel 01/02 : 0 1 2 3
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Trees [0] 2/-1/-1->0->-1 [1] -1/-1/-1->0->1
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO P2P Chunksize set to 131072
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:8747 [0] NCCL INFO [Proxy Service] Device 0 CPU core 14
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:8748 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 2
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO CC Off, workFifoBytes 1048576
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO ncclCommInitRankConfig comm 0x2c7a1020 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 8d000 commId 0xe65854c5713d0fb9 - Init COMPLETE
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 0 nranks 4 total 1.98 (kernels 0.27, alloc 0.00, bootstrap 1.70, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.00, rest 0.00)
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:8747 [0] NCCL INFO New proxy recv connection 0 from local rank 0, transport 2
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:8749 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 6
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7301f00074a0
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Channel 00/0 : 3[0] -> 0[0] [receive] via NET/Socket/0
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:8747 [0] NCCL INFO New proxy recv connection 1 from local rank 0, transport 2
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7301f0007518
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Channel 01/0 : 3[0] -> 0[0] [receive] via NET/Socket/0
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:8747 [0] NCCL INFO New proxy send connection 2 from local rank 0, transport 2
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7301f0007590
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:8747 [0] NCCL INFO New proxy send connection 3 from local rank 0, transport 2
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x7301f0007608
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [send] via NET/Socket/0
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO RAS client listening socket at ::1<28028>
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO NET/Socket : GPU Direct RDMA Disabled for HCA 0 'eth0'
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO ncclTopoGetCpuAffinity: Affinity for GPU 0 is 0-15. (GPU affinity = 0-15 ; CPU affinity = 0-15).
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO comm 0x18f32820 rank 1 nRanks 4 nNodes 4 localRanks 1 localRank 0 MNNVL 0
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Trees [0] -1/-1/-1->1->2 [1] 2/0/-1->1->3
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO P2P Chunksize set to 131072
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO PROFILER/Plugin: Could not find: libnccl-profiler.so
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Check P2P Type isAllDirectP2p 1 directMode 0 isAllCudaP2p 1
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:6542 [0] NCCL INFO [Proxy Service] Device 0 CPU core 0
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:6543 [0] NCCL INFO [Proxy Service UDS] Device 0 CPU core 14
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO 2 coll channels, 2 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO ncclCommInitRankConfig comm 0x18f32820 rank 1 nranks 4 cudaDev 0 nvmlDev 0 busId 8d000 commId 0xe65854c5713d0fb9 - Init COMPLETE
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Init timings - ncclCommInitRankConfig: rank 1 nranks 4 total 0.95 (kernels 0.28, alloc 0.00, bootstrap 0.66, allgathers 0.00, topo 0.00, graphs 0.00, connections 0.00, rest 0.00)
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:6542 [0] NCCL INFO New proxy recv connection 0 from local rank 0, transport 2
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:6565 [0] NCCL INFO [Proxy Progress] Device 0 CPU core 1
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x78ddfc00f480
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Channel 00/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:6542 [0] NCCL INFO New proxy recv connection 1 from local rank 0, transport 2
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x78ddfc00f4f8
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Channel 01/0 : 0[0] -> 1[0] [receive] via NET/Socket/0
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:6542 [0] NCCL INFO New proxy send connection 2 from local rank 0, transport 2
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x78ddfc00f570
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Channel 00/0 : 1[0] -> 2[0] [send] via NET/Socket/0
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:6542 [0] NCCL INFO New proxy send connection 3 from local rank 0, transport 2
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Connected to proxy localRank 0 -> connection 0x78ddfc00f5e8
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Channel 01/0 : 1[0] -> 2[0] [send] via NET/Socket/0
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO Connected all rings, use ring PXN 0 GDR 0
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   0%|          | 0/500 [00:00<?, ?it/s][Comm] Registered timed all-reduce comm hook (world_size=4).
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m [transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+[36m(head, rank=0, pid=3858)[0m [transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m [transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m [transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   0%|          | 1/500 [00:06<51:03,  6.14s/it]
+[36m(head, rank=0, pid=3858)[0m   0%|          | 2/500 [00:10<44:42,  5.39s/it]
+[36m(head, rank=0, pid=3858)[0m   1%|          | 3/500 [00:15<42:32,  5.14s/it]
+[36m(head, rank=0, pid=3858)[0m   1%|          | 4/500 [00:20<41:06,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m   1%|          | 5/500 [00:25<40:40,  4.93s/it]
+[36m(head, rank=0, pid=3858)[0m   1%|          | 6/500 [00:30<40:09,  4.88s/it]
+[36m(head, rank=0, pid=3858)[0m   1%|▏         | 7/500 [00:35<40:08,  4.89s/it]
+[36m(head, rank=0, pid=3858)[0m   2%|▏         | 8/500 [00:40<40:10,  4.90s/it]
+[36m(head, rank=0, pid=3858)[0m   2%|▏         | 9/500 [00:44<40:11,  4.91s/it][Comm] step=10 avg_step_time_s=4.8483 cumulative_comm_time_s=45.5710 cumulative_comm_bytes=30961203200
+[36m(head, rank=0, pid=3858)[0m 
+  2%|▏         | 10/500 [00:49<39:51,  4.88s/it]
+                                                
+{'loss': '11.04', 'grad_norm': '6.744', 'learning_rate': '7.2e-07', 'epoch': '0.1351'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   2%|▏         | 10/500 [00:49<39:51,  4.88s/it]
+[36m(head, rank=0, pid=3858)[0m   2%|▏         | 11/500 [00:54<39:34,  4.86s/it]
+[36m(head, rank=0, pid=3858)[0m   2%|▏         | 12/500 [00:59<39:25,  4.85s/it]
+[36m(head, rank=0, pid=3858)[0m   3%|▎         | 13/500 [01:04<39:27,  4.86s/it]
+[36m(head, rank=0, pid=3858)[0m   3%|▎         | 14/500 [01:09<39:33,  4.88s/it]
+[36m(head, rank=0, pid=3858)[0m   3%|▎         | 15/500 [01:14<39:17,  4.86s/it]
+[36m(head, rank=0, pid=3858)[0m   3%|▎         | 16/500 [01:18<39:18,  4.87s/it]
+[36m(head, rank=0, pid=3858)[0m   3%|▎         | 17/500 [01:23<39:14,  4.88s/it]
+[36m(head, rank=0, pid=3858)[0m   4%|▎         | 18/500 [01:28<39:01,  4.86s/it]
+[36m(head, rank=0, pid=3858)[0m   4%|▍         | 19/500 [01:33<38:57,  4.86s/it][Comm] step=20 avg_step_time_s=4.8646 cumulative_comm_time_s=91.3959 cumulative_comm_bytes=61922406400
+[36m(head, rank=0, pid=3858)[0m 
+  4%|▍         | 20/500 [01:38<39:01,  4.88s/it]
+                                                
+{'loss': '10.51', 'grad_norm': '5.193', 'learning_rate': '1.52e-06', 'epoch': '0.2703'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   4%|▍         | 20/500 [01:38<39:01,  4.88s/it]
+[36m(head, rank=0, pid=3858)[0m   4%|▍         | 21/500 [01:43<38:49,  4.86s/it]
+[36m(head, rank=0, pid=3858)[0m   4%|▍         | 22/500 [01:48<38:55,  4.89s/it]
+[36m(head, rank=0, pid=3858)[0m   5%|▍         | 23/500 [01:52<38:35,  4.85s/it]
+[36m(head, rank=0, pid=3858)[0m   5%|▍         | 24/500 [01:57<38:31,  4.86s/it]
+[36m(head, rank=0, pid=3858)[0m   5%|▌         | 25/500 [02:02<38:37,  4.88s/it]
+[36m(head, rank=0, pid=3858)[0m   5%|▌         | 26/500 [02:07<38:23,  4.86s/it]
+[36m(head, rank=0, pid=3858)[0m   5%|▌         | 27/500 [02:12<38:00,  4.82s/it]
+[36m(head, rank=0, pid=3858)[0m   6%|▌         | 28/500 [02:17<37:49,  4.81s/it]
+[36m(head, rank=0, pid=3858)[0m   6%|▌         | 29/500 [02:21<37:53,  4.83s/it][Comm] step=30 avg_step_time_s=4.8311 cumulative_comm_time_s=136.8918 cumulative_comm_bytes=92883609600
+[36m(head, rank=0, pid=3858)[0m 
+  6%|▌         | 30/500 [02:26<37:41,  4.81s/it]
+                                                
+{'loss': '9.758', 'grad_norm': '3.274', 'learning_rate': '2e-06', 'epoch': '0.4054'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   6%|▌         | 30/500 [02:26<37:41,  4.81s/it]
+[36m(head, rank=0, pid=3858)[0m   6%|▌         | 31/500 [02:31<37:21,  4.78s/it]
+[36m(head, rank=0, pid=3858)[0m   6%|▋         | 32/500 [02:36<37:35,  4.82s/it]
+[36m(head, rank=0, pid=3858)[0m   7%|▋         | 33/500 [02:41<37:25,  4.81s/it]
+[36m(head, rank=0, pid=3858)[0m   7%|▋         | 34/500 [02:45<37:06,  4.78s/it]
+[36m(head, rank=0, pid=3858)[0m   7%|▋         | 35/500 [02:50<37:22,  4.82s/it]
+[36m(head, rank=0, pid=3858)[0m   7%|▋         | 36/500 [02:55<37:25,  4.84s/it]
+[36m(head, rank=0, pid=3858)[0m   7%|▋         | 37/500 [03:00<37:26,  4.85s/it]
+[36m(head, rank=0, pid=3858)[0m   8%|▊         | 38/500 [03:05<37:20,  4.85s/it]
+[36m(head, rank=0, pid=3858)[0m   8%|▊         | 39/500 [03:10<37:02,  4.82s/it][Comm] step=40 avg_step_time_s=4.8292 cumulative_comm_time_s=182.3711 cumulative_comm_bytes=123844812800
+[36m(head, rank=0, pid=3858)[0m 
+  8%|▊         | 40/500 [03:15<37:08,  4.85s/it]
+                                                
+{'loss': '9.273', 'grad_norm': '2.621', 'learning_rate': '1.996e-06', 'epoch': '0.5405'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   8%|▊         | 40/500 [03:15<37:08,  4.85s/it]
+[36m(head, rank=0, pid=3858)[0m   8%|▊         | 41/500 [03:19<36:52,  4.82s/it]
+[36m(head, rank=0, pid=3858)[0m   8%|▊         | 42/500 [03:24<36:50,  4.83s/it]
+[36m(head, rank=0, pid=3858)[0m   9%|▊         | 43/500 [03:29<36:37,  4.81s/it]
+[36m(head, rank=0, pid=3858)[0m   9%|▉         | 44/500 [03:34<36:45,  4.84s/it]
+[36m(head, rank=0, pid=3858)[0m   9%|▉         | 45/500 [03:39<36:42,  4.84s/it]
+[36m(head, rank=0, pid=3858)[0m   9%|▉         | 46/500 [03:43<36:34,  4.83s/it]
+[36m(head, rank=0, pid=3858)[0m   9%|▉         | 47/500 [03:48<36:45,  4.87s/it]
+[36m(head, rank=0, pid=3858)[0m  10%|▉         | 48/500 [03:54<37:12,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  10%|▉         | 49/500 [03:59<37:23,  4.97s/it][Comm] step=50 avg_step_time_s=4.9033 cumulative_comm_time_s=228.6135 cumulative_comm_bytes=154806016000
+[36m(head, rank=0, pid=3858)[0m 
+ 10%|█         | 50/500 [04:04<37:19,  4.98s/it]
+                                                
+{'loss': '8.996', 'grad_norm': '2.367', 'learning_rate': '1.987e-06', 'epoch': '0.6757'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  10%|█         | 50/500 [04:04<37:19,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   0%|          | 0/16 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  19%|█▉        | 3/16 [00:00<00:00, 21.30it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  38%|███▊      | 6/16 [00:00<00:00, 20.99it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  56%|█████▋    | 9/16 [00:00<00:00, 21.02it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  75%|███████▌  | 12/16 [00:00<00:00, 20.97it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+ 94%|█████████▍| 15/16 [00:00<00:00, 20.92it/s][A
+                                                
+[36m(head, rank=0, pid=3858)[0m 
+                                               
+[A{'eval_loss': '8.389', 'eval_runtime': '1.375', 'eval_samples_per_second': '363.1', 'eval_steps_per_second': '11.64', 'epoch': '0.6757'}
+[36m(head, rank=0, pid=3858)[0m 
+ 10%|█         | 50/500 [04:05<37:19,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 20.92it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m                                                [A
+[36m(head, rank=0, pid=3858)[0m  10%|█         | 51/500 [04:10<40:50,  5.46s/it]
+[36m(head, rank=0, pid=3858)[0m  10%|█         | 52/500 [04:15<40:14,  5.39s/it]
+[36m(head, rank=0, pid=3858)[0m  11%|█         | 53/500 [04:20<39:15,  5.27s/it]
+[36m(head, rank=0, pid=3858)[0m  11%|█         | 54/500 [04:25<38:20,  5.16s/it]
+[36m(head, rank=0, pid=3858)[0m  11%|█         | 55/500 [04:30<37:49,  5.10s/it]
+[36m(head, rank=0, pid=3858)[0m  11%|█         | 56/500 [04:35<37:23,  5.05s/it]
+[36m(head, rank=0, pid=3858)[0m  11%|█▏        | 57/500 [04:40<37:08,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  12%|█▏        | 58/500 [04:45<36:50,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  12%|█▏        | 59/500 [04:50<36:44,  5.00s/it][Comm] step=60 avg_step_time_s=5.1446 cumulative_comm_time_s=275.8592 cumulative_comm_bytes=185767219200
+[36m(head, rank=0, pid=3858)[0m 
+ 12%|█▏        | 60/500 [04:55<36:31,  4.98s/it]
+                                                
+{'loss': '8.863', 'grad_norm': '2.38', 'learning_rate': '1.975e-06', 'epoch': '0.8108'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  12%|█▏        | 60/500 [04:55<36:31,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  12%|█▏        | 61/500 [05:00<36:30,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  12%|█▏        | 62/500 [05:05<36:40,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  13%|█▎        | 63/500 [05:10<36:37,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  13%|█▎        | 64/500 [05:15<36:35,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  13%|█▎        | 65/500 [05:20<36:28,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  13%|█▎        | 66/500 [05:25<36:05,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  13%|█▎        | 67/500 [05:30<35:46,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  14%|█▎        | 68/500 [05:35<35:38,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  14%|█▍        | 69/500 [05:40<35:24,  4.93s/it][Comm] step=70 avg_step_time_s=4.9845 cumulative_comm_time_s=322.9020 cumulative_comm_bytes=216728422400
+[36m(head, rank=0, pid=3858)[0m 
+ 14%|█▍        | 70/500 [05:45<35:32,  4.96s/it]
+                                                
+{'loss': '8.758', 'grad_norm': '2.259', 'learning_rate': '1.958e-06', 'epoch': '0.9459'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  14%|█▍        | 70/500 [05:45<35:32,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  14%|█▍        | 71/500 [05:50<35:06,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  14%|█▍        | 72/500 [05:55<35:02,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  15%|█▍        | 73/500 [06:00<35:09,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  15%|█▍        | 74/500 [06:04<34:55,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  15%|█▌        | 75/500 [06:09<35:07,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  15%|█▌        | 76/500 [06:14<35:03,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  15%|█▌        | 77/500 [06:19<34:40,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  16%|█▌        | 78/500 [06:24<34:36,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  16%|█▌        | 79/500 [06:29<34:44,  4.95s/it][Comm] step=80 avg_step_time_s=4.9535 cumulative_comm_time_s=369.5973 cumulative_comm_bytes=247689625600
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  16%|█▌        | 80/500 [06:34<35:05,  5.01s/it]
+                                                
+{'loss': '8.682', 'grad_norm': '2.191', 'learning_rate': '1.937e-06', 'epoch': '1.081'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  16%|█▌        | 80/500 [06:34<35:05,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  16%|█▌        | 81/500 [06:39<35:03,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  16%|█▋        | 82/500 [06:44<34:44,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  17%|█▋        | 83/500 [06:50<35:15,  5.07s/it]
+[36m(head, rank=0, pid=3858)[0m  17%|█▋        | 84/500 [06:55<34:58,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  17%|█▋        | 85/500 [06:59<34:23,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  17%|█▋        | 86/500 [07:04<34:34,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  17%|█▋        | 87/500 [07:09<34:11,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  18%|█▊        | 88/500 [07:14<34:05,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  18%|█▊        | 89/500 [07:19<33:56,  4.96s/it][Comm] step=90 avg_step_time_s=4.9694 cumulative_comm_time_s=416.4383 cumulative_comm_bytes=278650828800
+[36m(head, rank=0, pid=3858)[0m 
+ 18%|█▊        | 90/500 [07:24<33:36,  4.92s/it]
+                                                
+{'loss': '8.64', 'grad_norm': '2.166', 'learning_rate': '1.912e-06', 'epoch': '1.216'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  18%|█▊        | 90/500 [07:24<33:36,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  18%|█▊        | 91/500 [07:29<33:50,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  18%|█▊        | 92/500 [07:34<33:33,  4.93s/it]
+[36m(head, rank=0, pid=3858)[0m  19%|█▊        | 93/500 [07:39<33:13,  4.90s/it]
+[36m(head, rank=0, pid=3858)[0m  19%|█▉        | 94/500 [07:44<33:20,  4.93s/it]
+[36m(head, rank=0, pid=3858)[0m  19%|█▉        | 95/500 [07:49<32:53,  4.87s/it]
+[36m(head, rank=0, pid=3858)[0m  19%|█▉        | 96/500 [07:54<33:01,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  19%|█▉        | 97/500 [07:58<32:53,  4.90s/it]
+[36m(head, rank=0, pid=3858)[0m  20%|█▉        | 98/500 [08:03<32:25,  4.84s/it]
+[36m(head, rank=0, pid=3858)[0m  20%|█▉        | 99/500 [08:08<32:49,  4.91s/it][Comm] step=100 avg_step_time_s=4.9021 cumulative_comm_time_s=462.6503 cumulative_comm_bytes=309612032000
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  20%|██        | 100/500 [08:13<32:42,  4.91s/it]
+                                                 
+{'loss': '8.573', 'grad_norm': '2.172', 'learning_rate': '1.883e-06', 'epoch': '1.351'}
+[36m(head, rank=0, pid=3858)[0m 
+ 20%|██        | 100/500 [08:13<32:42,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   0%|          | 0/16 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  25%|██▌       | 4/16 [00:00<00:00, 28.37it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  44%|████▍     | 7/16 [00:00<00:00, 24.14it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  62%|██████▎   | 10/16 [00:00<00:00, 22.68it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  81%|████████▏ | 13/16 [00:00<00:00, 22.07it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.70it/s][A
+                                                 
+[36m(head, rank=0, pid=3858)[0m 
+                                               
+[A{'eval_loss': '7.898', 'eval_runtime': '0.7864', 'eval_samples_per_second': '634.5', 'eval_steps_per_second': '20.34', 'epoch': '1.351'}
+[36m(head, rank=0, pid=3858)[0m 
+ 20%|██        | 100/500 [08:14<32:42,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.70it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m                                                [A
+[36m(head, rank=0, pid=3858)[0m  20%|██        | 101/500 [08:19<34:17,  5.16s/it]
+[36m(head, rank=0, pid=3858)[0m  20%|██        | 102/500 [08:24<33:57,  5.12s/it]
+[36m(head, rank=0, pid=3858)[0m  21%|██        | 103/500 [08:29<33:20,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  21%|██        | 104/500 [08:33<32:40,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  21%|██        | 105/500 [08:38<32:38,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  21%|██        | 106/500 [08:43<32:13,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  21%|██▏       | 107/500 [08:48<32:12,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  22%|██▏       | 108/500 [08:53<32:06,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  22%|██▏       | 109/500 [08:58<32:10,  4.94s/it][Comm] step=110 avg_step_time_s=5.0083 cumulative_comm_time_s=509.1500 cumulative_comm_bytes=340573235200
+[36m(head, rank=0, pid=3858)[0m 
+ 22%|██▏       | 110/500 [09:03<32:25,  4.99s/it]
+                                                 
+{'loss': '8.484', 'grad_norm': '2.106', 'learning_rate': '1.85e-06', 'epoch': '1.486'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  22%|██▏       | 110/500 [09:03<32:25,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  22%|██▏       | 111/500 [09:08<32:21,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  22%|██▏       | 112/500 [09:13<32:14,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  23%|██▎       | 113/500 [09:18<32:11,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  23%|██▎       | 114/500 [09:23<31:48,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  23%|██▎       | 115/500 [09:28<31:51,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  23%|██▎       | 116/500 [09:33<31:47,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  23%|██▎       | 117/500 [09:38<31:21,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  24%|██▎       | 118/500 [09:43<31:18,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  24%|██▍       | 119/500 [09:48<31:16,  4.92s/it][Comm] step=120 avg_step_time_s=4.9365 cumulative_comm_time_s=555.7099 cumulative_comm_bytes=371534438400
+[36m(head, rank=0, pid=3858)[0m 
+ 24%|██▍       | 120/500 [09:53<31:10,  4.92s/it]
+                                                 
+{'loss': '8.398', 'grad_norm': '2.057', 'learning_rate': '1.813e-06', 'epoch': '1.622'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  24%|██▍       | 120/500 [09:53<31:10,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  24%|██▍       | 121/500 [09:58<31:19,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  24%|██▍       | 122/500 [10:02<31:04,  4.93s/it]
+[36m(head, rank=0, pid=3858)[0m  25%|██▍       | 123/500 [10:07<31:03,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  25%|██▍       | 124/500 [10:12<31:01,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  25%|██▌       | 125/500 [10:17<30:50,  4.93s/it]
+[36m(head, rank=0, pid=3858)[0m  25%|██▌       | 126/500 [10:22<31:08,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  25%|██▌       | 127/500 [10:27<31:06,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  26%|██▌       | 128/500 [10:33<31:06,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  26%|██▌       | 129/500 [10:38<31:00,  5.01s/it][Comm] step=130 avg_step_time_s=4.9842 cumulative_comm_time_s=602.7386 cumulative_comm_bytes=402495641600
+[36m(head, rank=0, pid=3858)[0m 
+ 26%|██▌       | 130/500 [10:42<30:39,  4.97s/it]
+                                                 
+{'loss': '8.311', 'grad_norm': '1.938', 'learning_rate': '1.773e-06', 'epoch': '1.757'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  26%|██▌       | 130/500 [10:42<30:39,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  26%|██▌       | 131/500 [10:47<30:32,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  26%|██▋       | 132/500 [10:52<30:28,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  27%|██▋       | 133/500 [10:57<30:01,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  27%|██▋       | 134/500 [11:02<29:52,  4.90s/it]
+[36m(head, rank=0, pid=3858)[0m  27%|██▋       | 135/500 [11:07<29:56,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  27%|██▋       | 136/500 [11:12<29:46,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  27%|██▋       | 137/500 [11:17<29:53,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  28%|██▊       | 138/500 [11:22<30:00,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  28%|██▊       | 139/500 [11:27<29:52,  4.97s/it][Comm] step=140 avg_step_time_s=4.9485 cumulative_comm_time_s=649.4073 cumulative_comm_bytes=433456844800
+[36m(head, rank=0, pid=3858)[0m 
+ 28%|██▊       | 140/500 [11:32<29:56,  4.99s/it]
+                                                 
+{'loss': '8.245', 'grad_norm': '1.887', 'learning_rate': '1.729e-06', 'epoch': '1.892'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  28%|██▊       | 140/500 [11:32<29:56,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  28%|██▊       | 141/500 [11:37<29:33,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  28%|██▊       | 142/500 [11:42<29:36,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  29%|██▊       | 143/500 [11:47<29:26,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  29%|██▉       | 144/500 [11:52<29:24,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  29%|██▉       | 145/500 [11:57<29:32,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  29%|██▉       | 146/500 [12:02<29:13,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  29%|██▉       | 147/500 [12:07<29:10,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  30%|██▉       | 148/500 [12:12<29:28,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  30%|██▉       | 149/500 [12:17<29:18,  5.01s/it][Comm] step=150 avg_step_time_s=4.9759 cumulative_comm_time_s=696.3282 cumulative_comm_bytes=464418048000
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  30%|███       | 150/500 [12:22<29:08,  5.00s/it]
+                                                 
+{'loss': '8.228', 'grad_norm': '1.91', 'learning_rate': '1.682e-06', 'epoch': '2.027'}
+[36m(head, rank=0, pid=3858)[0m 
+ 30%|███       | 150/500 [12:22<29:08,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   0%|          | 0/16 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  25%|██▌       | 4/16 [00:00<00:00, 28.13it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  44%|████▍     | 7/16 [00:00<00:00, 23.88it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  62%|██████▎   | 10/16 [00:00<00:00, 22.53it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  81%|████████▏ | 13/16 [00:00<00:00, 21.86it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.54it/s][A
+                                                 
+[36m(head, rank=0, pid=3858)[0m 
+                                               
+[A{'eval_loss': '7.482', 'eval_runtime': '0.7918', 'eval_samples_per_second': '630.2', 'eval_steps_per_second': '20.21', 'epoch': '2.027'}
+[36m(head, rank=0, pid=3858)[0m 
+ 30%|███       | 150/500 [12:22<29:08,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.54it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m                                                [A
+[36m(head, rank=0, pid=3858)[0m  30%|███       | 151/500 [12:27<30:33,  5.25s/it]
+[36m(head, rank=0, pid=3858)[0m  30%|███       | 152/500 [12:33<30:07,  5.19s/it]
+[36m(head, rank=0, pid=3858)[0m  31%|███       | 153/500 [12:38<29:41,  5.13s/it]
+[36m(head, rank=0, pid=3858)[0m  31%|███       | 154/500 [12:43<29:25,  5.10s/it]
+[36m(head, rank=0, pid=3858)[0m  31%|███       | 155/500 [12:47<28:53,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  31%|███       | 156/500 [12:52<28:41,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  31%|███▏      | 157/500 [12:57<28:37,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  32%|███▏      | 158/500 [13:02<28:25,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  32%|███▏      | 159/500 [13:07<28:19,  4.98s/it][Comm] step=160 avg_step_time_s=5.0503 cumulative_comm_time_s=743.2445 cumulative_comm_bytes=495379251200
+[36m(head, rank=0, pid=3858)[0m 
+ 32%|███▏      | 160/500 [13:12<28:00,  4.94s/it]
+                                                 
+{'loss': '8.146', 'grad_norm': '1.86', 'learning_rate': '1.632e-06', 'epoch': '2.162'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  32%|███▏      | 160/500 [13:12<28:00,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  32%|███▏      | 161/500 [13:17<28:16,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  32%|███▏      | 162/500 [13:22<28:25,  5.05s/it]
+[36m(head, rank=0, pid=3858)[0m  33%|███▎      | 163/500 [13:27<28:22,  5.05s/it]
+[36m(head, rank=0, pid=3858)[0m  33%|███▎      | 164/500 [13:33<28:15,  5.05s/it]
+[36m(head, rank=0, pid=3858)[0m  33%|███▎      | 165/500 [13:37<27:54,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  33%|███▎      | 166/500 [13:42<27:41,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  33%|███▎      | 167/500 [13:47<27:53,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  34%|███▎      | 168/500 [13:53<27:50,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  34%|███▍      | 169/500 [13:57<27:33,  4.99s/it][Comm] step=170 avg_step_time_s=5.0287 cumulative_comm_time_s=790.7217 cumulative_comm_bytes=526340454400
+[36m(head, rank=0, pid=3858)[0m 
+ 34%|███▍      | 170/500 [14:02<27:27,  4.99s/it]
+                                                 
+{'loss': '8.126', 'grad_norm': '1.841', 'learning_rate': '1.58e-06', 'epoch': '2.297'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  34%|███▍      | 170/500 [14:02<27:27,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  34%|███▍      | 171/500 [14:07<27:16,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  34%|███▍      | 172/500 [14:12<27:09,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  35%|███▍      | 173/500 [14:17<27:01,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  35%|███▍      | 174/500 [14:22<26:57,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  35%|███▌      | 175/500 [14:27<26:52,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  35%|███▌      | 176/500 [14:32<26:52,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  35%|███▌      | 177/500 [14:37<26:54,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  36%|███▌      | 178/500 [14:42<27:05,  5.05s/it]
+[36m(head, rank=0, pid=3858)[0m  36%|███▌      | 179/500 [14:47<26:53,  5.03s/it][Comm] step=180 avg_step_time_s=4.9916 cumulative_comm_time_s=837.8352 cumulative_comm_bytes=557301657600
+[36m(head, rank=0, pid=3858)[0m 
+ 36%|███▌      | 180/500 [14:52<26:42,  5.01s/it]
+                                                 
+{'loss': '8.062', 'grad_norm': '1.892', 'learning_rate': '1.525e-06', 'epoch': '2.432'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  36%|███▌      | 180/500 [14:52<26:42,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  36%|███▌      | 181/500 [14:57<26:37,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  36%|███▋      | 182/500 [15:02<26:20,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  37%|███▋      | 183/500 [15:07<26:26,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  37%|███▋      | 184/500 [15:12<26:32,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  37%|███▋      | 185/500 [15:17<26:28,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  37%|███▋      | 186/500 [15:23<26:30,  5.06s/it]
+[36m(head, rank=0, pid=3858)[0m  37%|███▋      | 187/500 [15:28<26:30,  5.08s/it]
+[36m(head, rank=0, pid=3858)[0m  38%|███▊      | 188/500 [15:33<26:35,  5.11s/it]
+[36m(head, rank=0, pid=3858)[0m  38%|███▊      | 189/500 [15:38<26:26,  5.10s/it][Comm] step=190 avg_step_time_s=5.0598 cumulative_comm_time_s=885.6069 cumulative_comm_bytes=588262860800
+[36m(head, rank=0, pid=3858)[0m 
+ 38%|███▊      | 190/500 [15:43<26:07,  5.06s/it]
+                                                 
+{'loss': '8.024', 'grad_norm': '1.824', 'learning_rate': '1.467e-06', 'epoch': '2.568'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  38%|███▊      | 190/500 [15:43<26:07,  5.06s/it]
+[36m(head, rank=0, pid=3858)[0m  38%|███▊      | 191/500 [15:48<25:48,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  38%|███▊      | 192/500 [15:53<25:43,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  39%|███▊      | 193/500 [15:58<25:36,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  39%|███▉      | 194/500 [16:03<25:40,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  39%|███▉      | 195/500 [16:08<25:36,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  39%|███▉      | 196/500 [16:13<25:44,  5.08s/it]
+[36m(head, rank=0, pid=3858)[0m  39%|███▉      | 197/500 [16:18<25:35,  5.07s/it]
+[36m(head, rank=0, pid=3858)[0m  40%|███▉      | 198/500 [16:23<25:18,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  40%|███▉      | 199/500 [16:28<25:06,  5.01s/it][Comm] step=200 avg_step_time_s=5.0063 cumulative_comm_time_s=932.8499 cumulative_comm_bytes=619224064000
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  40%|████      | 200/500 [16:33<24:52,  4.97s/it]
+                                                 
+{'loss': '7.971', 'grad_norm': '1.837', 'learning_rate': '1.408e-06', 'epoch': '2.703'}
+[36m(head, rank=0, pid=3858)[0m 
+ 40%|████      | 200/500 [16:33<24:52,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   0%|          | 0/16 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  25%|██▌       | 4/16 [00:00<00:00, 28.48it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  44%|████▍     | 7/16 [00:00<00:00, 23.97it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  62%|██████▎   | 10/16 [00:00<00:00, 22.62it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  81%|████████▏ | 13/16 [00:00<00:00, 21.87it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.56it/s][A
+                                                 
+[36m(head, rank=0, pid=3858)[0m 
+                                               
+[A{'eval_loss': '7.208', 'eval_runtime': '0.7888', 'eval_samples_per_second': '632.6', 'eval_steps_per_second': '20.28', 'epoch': '2.703'}
+[36m(head, rank=0, pid=3858)[0m 
+ 40%|████      | 200/500 [16:34<24:52,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.56it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m                                                [A
+[36m(head, rank=0, pid=3858)[0m  40%|████      | 201/500 [16:39<25:53,  5.20s/it]
+[36m(head, rank=0, pid=3858)[0m  40%|████      | 202/500 [16:44<25:31,  5.14s/it]
+[36m(head, rank=0, pid=3858)[0m  41%|████      | 203/500 [16:49<25:13,  5.10s/it]
+[36m(head, rank=0, pid=3858)[0m  41%|████      | 204/500 [16:54<25:12,  5.11s/it]
+[36m(head, rank=0, pid=3858)[0m  41%|████      | 205/500 [16:59<25:01,  5.09s/it]
+[36m(head, rank=0, pid=3858)[0m  41%|████      | 206/500 [17:04<25:07,  5.13s/it]
+[36m(head, rank=0, pid=3858)[0m  41%|████▏     | 207/500 [17:09<25:00,  5.12s/it]
+[36m(head, rank=0, pid=3858)[0m  42%|████▏     | 208/500 [17:14<24:48,  5.10s/it]
+[36m(head, rank=0, pid=3858)[0m  42%|████▏     | 209/500 [17:19<24:39,  5.09s/it][Comm] step=210 avg_step_time_s=5.1318 cumulative_comm_time_s=980.5476 cumulative_comm_bytes=650185267200
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  42%|████▏     | 210/500 [17:24<24:26,  5.06s/it]
+                                                 
+{'loss': '7.923', 'grad_norm': '1.784', 'learning_rate': '1.347e-06', 'epoch': '2.838'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  42%|████▏     | 210/500 [17:24<24:26,  5.06s/it]
+[36m(head, rank=0, pid=3858)[0m  42%|████▏     | 211/500 [17:29<24:14,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  42%|████▏     | 212/500 [17:34<24:17,  5.06s/it]
+[36m(head, rank=0, pid=3858)[0m  43%|████▎     | 213/500 [17:40<24:23,  5.10s/it]
+[36m(head, rank=0, pid=3858)[0m  43%|████▎     | 214/500 [17:45<24:07,  5.06s/it]
+[36m(head, rank=0, pid=3858)[0m  43%|████▎     | 215/500 [17:50<23:52,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  43%|████▎     | 216/500 [17:54<23:36,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  43%|████▎     | 217/500 [17:59<23:30,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  44%|████▎     | 218/500 [18:04<23:29,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  44%|████▍     | 219/500 [18:09<23:18,  4.98s/it][Comm] step=220 avg_step_time_s=5.0180 cumulative_comm_time_s=1027.9091 cumulative_comm_bytes=681146470400
+[36m(head, rank=0, pid=3858)[0m 
+ 44%|████▍     | 220/500 [18:14<23:27,  5.03s/it]
+                                                 
+{'loss': '7.851', 'grad_norm': '1.677', 'learning_rate': '1.284e-06', 'epoch': '2.973'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  44%|████▍     | 220/500 [18:15<23:27,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  44%|████▍     | 221/500 [18:20<23:30,  5.06s/it]
+[36m(head, rank=0, pid=3858)[0m  44%|████▍     | 222/500 [18:25<23:32,  5.08s/it]
+[36m(head, rank=0, pid=3858)[0m  45%|████▍     | 223/500 [18:30<23:20,  5.06s/it]
+[36m(head, rank=0, pid=3858)[0m  45%|████▍     | 224/500 [18:35<23:17,  5.06s/it]
+[36m(head, rank=0, pid=3858)[0m  45%|████▌     | 225/500 [18:40<23:04,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  45%|████▌     | 226/500 [18:45<22:54,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  45%|████▌     | 227/500 [18:50<22:54,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  46%|████▌     | 228/500 [18:55<22:48,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  46%|███���▌     | 229/500 [19:00<22:36,  5.01s/it][Comm] step=230 avg_step_time_s=5.0283 cumulative_comm_time_s=1075.3213 cumulative_comm_bytes=712107673600
+[36m(head, rank=0, pid=3858)[0m 
+ 46%|████▌     | 230/500 [19:05<22:27,  4.99s/it]
+                                                 
+{'loss': '7.811', 'grad_norm': '1.661', 'learning_rate': '1.22e-06', 'epoch': '3.108'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  46%|████▌     | 230/500 [19:05<22:27,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  46%|████▌     | 231/500 [19:10<22:27,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  46%|████▋     | 232/500 [19:15<22:34,  5.05s/it]
+[36m(head, rank=0, pid=3858)[0m  47%|████▋     | 233/500 [19:20<22:26,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  47%|████▋     | 234/500 [19:25<22:11,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  47%|████▋     | 235/500 [19:30<22:05,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  47%|████▋     | 236/500 [19:35<21:51,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  47%|████▋     | 237/500 [19:40<21:49,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  48%|████▊     | 238/500 [19:45<21:52,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  48%|████▊     | 239/500 [19:50<21:33,  4.95s/it][Comm] step=240 avg_step_time_s=4.9956 cumulative_comm_time_s=1122.4482 cumulative_comm_bytes=743068876800
+[36m(head, rank=0, pid=3858)[0m 
+ 48%|████▊     | 240/500 [19:55<21:32,  4.97s/it]
+                                                 
+{'loss': '7.741', 'grad_norm': '1.553', 'learning_rate': '1.155e-06', 'epoch': '3.243'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  48%|████▊     | 240/500 [19:55<21:32,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  48%|████▊     | 241/500 [20:00<21:24,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  48%|████▊     | 242/500 [20:05<21:21,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  49%|████▊     | 243/500 [20:10<21:19,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  49%|████▉     | 244/500 [20:15<21:08,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  49%|████▉     | 245/500 [20:19<21:00,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  49%|████▉     | 246/500 [20:24<20:49,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  49%|████▉     | 247/500 [20:29<20:36,  4.89s/it]
+[36m(head, rank=0, pid=3858)[0m  50%|████▉     | 248/500 [20:34<20:49,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  50%|████▉     | 249/500 [20:39<20:52,  4.99s/it][Comm] step=250 avg_step_time_s=4.9538 cumulative_comm_time_s=1169.1629 cumulative_comm_bytes=774030080000
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  50%|█████     | 250/500 [20:44<20:43,  4.97s/it]
+                                                 
+{'loss': '7.72', 'grad_norm': '1.611', 'learning_rate': '1.089e-06', 'epoch': '3.378'}
+[36m(head, rank=0, pid=3858)[0m 
+ 50%|█████     | 250/500 [20:44<20:43,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   0%|          | 0/16 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  25%|██▌       | 4/16 [00:00<00:00, 28.52it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  44%|████▍     | 7/16 [00:00<00:00, 24.06it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  62%|██████▎   | 10/16 [00:00<00:00, 22.68it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  81%|████████▏ | 13/16 [00:00<00:00, 21.97it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.56it/s][A
+                                                 
+[36m(head, rank=0, pid=3858)[0m 
+                                               
+[A{'eval_loss': '7.011', 'eval_runtime': '0.7867', 'eval_samples_per_second': '634.3', 'eval_steps_per_second': '20.34', 'epoch': '3.378'}
+[36m(head, rank=0, pid=3858)[0m 
+ 50%|█████     | 250/500 [20:45<20:43,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.56it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m                                                [A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.29s/it][A
+Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.29s/it]
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  50%|█████     | 251/500 [20:58<31:49,  7.67s/it]
+[36m(head, rank=0, pid=3858)[0m  50%|█████     | 252/500 [21:03<28:14,  6.83s/it]
+[36m(head, rank=0, pid=3858)[0m  51%|█████     | 253/500 [21:08<25:49,  6.27s/it]
+[36m(head, rank=0, pid=3858)[0m  51%|█████     | 254/500 [21:13<24:14,  5.91s/it]
+[36m(head, rank=0, pid=3858)[0m  51%|█████     | 255/500 [21:18<22:58,  5.63s/it]
+[36m(head, rank=0, pid=3858)[0m  51%|█████     | 256/500 [21:23<22:11,  5.46s/it]
+[36m(head, rank=0, pid=3858)[0m  51%|█████▏    | 257/500 [21:28<21:37,  5.34s/it]
+[36m(head, rank=0, pid=3858)[0m  52%|█████▏    | 258/500 [21:33<21:00,  5.21s/it]
+[36m(head, rank=0, pid=3858)[0m  52%|█████▏    | 259/500 [21:38<20:43,  5.16s/it][Comm] step=260 avg_step_time_s=5.8885 cumulative_comm_time_s=1216.2561 cumulative_comm_bytes=804991283200
+[36m(head, rank=0, pid=3858)[0m 
+ 52%|█████▏    | 260/500 [21:43<20:24,  5.10s/it]
+                                                 
+{'loss': '7.697', 'grad_norm': '1.546', 'learning_rate': '1.023e-06', 'epoch': '3.514'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  52%|█████▏    | 260/500 [21:43<20:24,  5.10s/it]
+[36m(head, rank=0, pid=3858)[0m  52%|█████▏    | 261/500 [21:48<20:05,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  52%|█████▏    | 262/500 [21:53<20:02,  5.05s/it]
+[36m(head, rank=0, pid=3858)[0m  53%|█████▎    | 263/500 [21:58<19:48,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  53%|█████▎    | 264/500 [22:03<19:35,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  53%|█████▎    | 265/500 [22:08<19:43,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  53%|█████▎    | 266/500 [22:13<19:32,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  53%|█████▎    | 267/500 [22:18<19:30,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  54%|█████▎    | 268/500 [22:23<19:25,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  54%|█████▍    | 269/500 [22:28<19:26,  5.05s/it][Comm] step=270 avg_step_time_s=5.0197 cumulative_comm_time_s=1263.6179 cumulative_comm_bytes=835952486400
+[36m(head, rank=0, pid=3858)[0m 
+ 54%|█████▍    | 270/500 [22:33<19:23,  5.06s/it]
+                                                 
+{'loss': '7.676', 'grad_norm': '1.477', 'learning_rate': '9.57e-07', 'epoch': '3.649'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  54%|█████▍    | 270/500 [22:33<19:23,  5.06s/it]
+[36m(head, rank=0, pid=3858)[0m  54%|█████▍    | 271/500 [22:38<19:14,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  54%|█████▍    | 272/500 [22:43<18:57,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  55%|█████▍    | 273/500 [22:48<19:04,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  55%|█████▍    | 274/500 [22:53<18:55,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  55%|█████▌    | 275/500 [22:58<18:52,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  55%|█████▌    | 276/500 [23:04<18:53,  5.06s/it]
+[36m(head, rank=0, pid=3858)[0m  55%|█████▌    | 277/500 [23:08<18:33,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  56%|█████▌    | 278/500 [23:13<18:24,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  56%|█████▌    | 279/500 [23:18<18:27,  5.01s/it][Comm] step=280 avg_step_time_s=5.0016 cumulative_comm_time_s=1310.8059 cumulative_comm_bytes=866913689600
+[36m(head, rank=0, pid=3858)[0m 
+ 56%|█████▌    | 280/500 [23:23<18:19,  5.00s/it]
+                                                 
+{'loss': '7.66', 'grad_norm': '1.451', 'learning_rate': '8.911e-07', 'epoch': '3.784'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  56%|█████▌    | 280/500 [23:23<18:19,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  56%|█████▌    | 281/500 [23:28<18:09,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  56%|█████▋    | 282/500 [23:33<17:57,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  57%|█████▋    | 283/500 [23:38<17:58,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  57%|█████▋    | 284/500 [23:43<18:01,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  57%|█████▋    | 285/500 [23:48<17:43,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  57%|█████▋    | 286/500 [23:53<17:37,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  57%|█████▋    | 287/500 [23:58<17:39,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  58%|█████▊    | 288/500 [24:03<17:31,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  58%|█████▊    | 289/500 [24:08<17:20,  4.93s/it][Comm] step=290 avg_step_time_s=4.9439 cumulative_comm_time_s=1357.4274 cumulative_comm_bytes=897874892800
+[36m(head, rank=0, pid=3858)[0m 
+ 58%|█████▊    | 290/500 [24:13<17:16,  4.94s/it]
+                                                 
+{'loss': '7.648', 'grad_norm': '1.522', 'learning_rate': '8.256e-07', 'epoch': '3.919'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  58%|█████▊    | 290/500 [24:13<17:16,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  58%|█████▊    | 291/500 [24:18<17:08,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  58%|█████▊    | 292/500 [24:23<17:08,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  59%|█████▊    | 293/500 [24:28<17:24,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  59%|█████▉    | 294/500 [24:33<17:14,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  59%|█████▉    | 295/500 [24:38<17:14,  5.05s/it]
+[36m(head, rank=0, pid=3858)[0m  59%|█████▉    | 296/500 [24:43<17:03,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  59%|█████▉    | 297/500 [24:48<16:59,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  60%|█████▉    | 298/500 [24:53<17:13,  5.12s/it]
+[36m(head, rank=0, pid=3858)[0m  60%|█████▉    | 299/500 [24:58<17:03,  5.09s/it][Comm] step=300 avg_step_time_s=5.0564 cumulative_comm_time_s=1405.1334 cumulative_comm_bytes=928836096000
+[36m(head, rank=0, pid=3858)[0m 
+ 60%|██████    | 300/500 [25:03<16:51,  5.06s/it]
+                                                 
+{'loss': '7.587', 'grad_norm': '1.454', 'learning_rate': '7.609e-07', 'epoch': '4.054'}
+[36m(head, rank=0, pid=3858)[0m 
+ 60%|██████    | 300/500 [25:03<16:51,  5.06s/it]
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   0%|          | 0/16 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  25%|██▌       | 4/16 [00:00<00:00, 28.25it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  44%|████▍     | 7/16 [00:00<00:00, 23.91it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  62%|██████▎   | 10/16 [00:00<00:00, 22.53it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  81%|████████▏ | 13/16 [00:00<00:00, 21.86it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m 100%|██████████| 16/16 [00:00<00:00, 21.50it/s][A
+                                                 
+[36m(head, rank=0, pid=3858)[0m 
+                                               
+[A{'eval_loss': '6.91', 'eval_runtime': '0.791', 'eval_samples_per_second': '630.8', 'eval_steps_per_second': '20.23', 'epoch': '4.054'}
+[36m(head, rank=0, pid=3858)[0m 
+ 60%|██████    | 300/500 [25:04<16:51,  5.06s/it]
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.50it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m                                                [A
+[36m(head, rank=0, pid=3858)[0m  60%|██████    | 301/500 [25:09<17:35,  5.30s/it]
+[36m(head, rank=0, pid=3858)[0m  60%|██████    | 302/500 [25:14<17:09,  5.20s/it]
+[36m(head, rank=0, pid=3858)[0m  61%|██████    | 303/500 [25:19<16:51,  5.13s/it]
+[36m(head, rank=0, pid=3858)[0m  61%|██████    | 304/500 [25:24<16:36,  5.08s/it]
+[36m(head, rank=0, pid=3858)[0m  61%|██████    | 305/500 [25:29<16:28,  5.07s/it]
+[36m(head, rank=0, pid=3858)[0m  61%|██████    | 306/500 [25:34<16:18,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  61%|██████▏   | 307/500 [25:39<16:21,  5.09s/it]
+[36m(head, rank=0, pid=3858)[0m  62%|██████▏   | 308/500 [25:44<16:11,  5.06s/it]
+[36m(head, rank=0, pid=3858)[0m  62%|██████▏   | 309/500 [25:49<16:06,  5.06s/it][Comm] step=310 avg_step_time_s=5.0983 cumulative_comm_time_s=1452.4996 cumulative_comm_bytes=959797299200
+[36m(head, rank=0, pid=3858)[0m 
+ 62%|██████▏   | 310/500 [25:54<15:54,  5.02s/it]
+                                                 
+{'loss': '7.569', 'grad_norm': '1.454', 'learning_rate': '6.973e-07', 'epoch': '4.189'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  62%|██████▏   | 310/500 [25:54<15:54,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  62%|██████▏   | 311/500 [25:59<15:42,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  62%|██████▏   | 312/500 [26:04<15:30,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  63%|██████▎   | 313/500 [26:09<15:23,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  63%|██████▎   | 314/500 [26:14<15:24,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  63%|██████▎   | 315/500 [26:19<15:24,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  63%|██████▎   | 316/500 [26:24<15:14,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  63%|██████▎   | 317/500 [26:29<15:08,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  64%|██████▎   | 318/500 [26:34<15:13,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  64%|██████▍   | 319/500 [26:39<15:07,  5.01s/it][Comm] step=320 avg_step_time_s=4.9796 cumulative_comm_time_s=1499.4626 cumulative_comm_bytes=990758502400
+[36m(head, rank=0, pid=3858)[0m 
+ 64%|██████▍   | 320/500 [26:44<15:02,  5.01s/it]
+                                                 
+{'loss': '7.599', 'grad_norm': '1.353', 'learning_rate': '6.35e-07', 'epoch': '4.324'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  64%|██████▍   | 320/500 [26:44<15:02,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  64%|██████▍   | 321/500 [26:49<15:00,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  64%|██████▍   | 322/500 [26:54<14:50,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  65%|██████▍   | 323/500 [26:59<14:44,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  65%|██████▍   | 324/500 [27:04<14:42,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  65%|██████▌   | 325/500 [27:09<14:34,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  65%|██████▌   | 326/500 [27:14<14:32,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  65%|██████▌   | 327/500 [27:19<14:23,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  66%|██████▌   | 328/500 [27:24<14:13,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  66%|██████▌   | 329/500 [27:29<14:10,  4.98s/it][Comm] step=330 avg_step_time_s=4.9894 cumulative_comm_time_s=1546.5219 cumulative_comm_bytes=1021719705600
+[36m(head, rank=0, pid=3858)[0m 
+ 66%|██████▌   | 330/500 [27:34<14:06,  4.98s/it]
+                                                 
+{'loss': '7.581', 'grad_norm': '1.384', 'learning_rate': '5.742e-07', 'epoch': '4.459'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  66%|██████▌   | 330/500 [27:34<14:06,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  66%|██████▌   | 331/500 [27:39<14:01,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  66%|██████▋   | 332/500 [27:44<14:03,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  67%|██████▋   | 333/500 [27:49<13:56,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  67%|██████▋   | 334/500 [27:54<13:51,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  67%|██████▋   | 335/500 [27:59<13:45,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  67%|██████▋   | 336/500 [28:04<13:33,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  67%|██████▋   | 337/500 [28:09<13:34,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  68%|██████▊   | 338/500 [28:14<13:31,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  68%|██████▊   | 339/500 [28:19<13:24,  5.00s/it][Comm] step=340 avg_step_time_s=5.0084 cumulative_comm_time_s=1593.7575 cumulative_comm_bytes=1052680908800
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  68%|██████▊   | 340/500 [28:24<13:22,  5.02s/it]
+                                                 
+{'loss': '7.555', 'grad_norm': '1.372', 'learning_rate': '5.154e-07', 'epoch': '4.595'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  68%|██████▊   | 340/500 [28:24<13:22,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  68%|██████▊   | 341/500 [28:29<13:20,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  68%|██████▊   | 342/500 [28:34<13:19,  5.06s/it]
+[36m(head, rank=0, pid=3858)[0m  69%|██████▊   | 343/500 [28:39<13:10,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  69%|██████▉   | 344/500 [28:44<12:58,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  69%|██████▉   | 345/500 [28:49<13:02,  5.05s/it]
+[36m(head, rank=0, pid=3858)[0m  69%|██████▉   | 346/500 [28:54<12:56,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  69%|██████▉   | 347/500 [28:59<12:51,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  70%|██████▉   | 348/500 [29:05<12:55,  5.10s/it]
+[36m(head, rank=0, pid=3858)[0m  70%|██████▉   | 349/500 [29:10<12:51,  5.11s/it][Comm] step=350 avg_step_time_s=5.0512 cumulative_comm_time_s=1641.4475 cumulative_comm_bytes=1083642112000
+[36m(head, rank=0, pid=3858)[0m 
+ 70%|███████   | 350/500 [29:15<12:34,  5.03s/it]
+                                                 
+{'loss': '7.538', 'grad_norm': '1.409', 'learning_rate': '4.586e-07', 'epoch': '4.73'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  70%|███████   | 350/500 [29:15<12:34,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   0%|          | 0/16 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  25%|██▌       | 4/16 [00:00<00:00, 28.49it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  44%|████▍     | 7/16 [00:00<00:00, 24.08it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  62%|██████▎   | 10/16 [00:00<00:00, 22.57it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  81%|████████▏ | 13/16 [00:00<00:00, 21.95it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.44it/s][A
+                                                 
+[36m(head, rank=0, pid=3858)[0m 
+                                               
+[A{'eval_loss': '6.855', 'eval_runtime': '0.7872', 'eval_samples_per_second': '633.9', 'eval_steps_per_second': '20.32', 'epoch': '4.73'}
+[36m(head, rank=0, pid=3858)[0m 
+ 70%|███████   | 350/500 [29:15<12:34,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.44it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m                                                [A
+[36m(head, rank=0, pid=3858)[0m  70%|███████   | 351/500 [29:20<13:01,  5.25s/it]
+[36m(head, rank=0, pid=3858)[0m  70%|███████   | 352/500 [29:25<12:36,  5.11s/it]
+[36m(head, rank=0, pid=3858)[0m  71%|███████   | 353/500 [29:30<12:22,  5.05s/it]
+[36m(head, rank=0, pid=3858)[0m  71%|███████   | 354/500 [29:35<12:18,  5.06s/it]
+[36m(head, rank=0, pid=3858)[0m  71%|███████   | 355/500 [29:40<11:59,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  71%|███████   | 356/500 [29:45<11:51,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  71%|███████▏  | 357/500 [29:50<11:45,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  72%|███████▏  | 358/500 [29:55<11:42,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  72%|███████▏  | 359/500 [30:00<11:35,  4.93s/it][Comm] step=360 avg_step_time_s=4.9825 cumulative_comm_time_s=1687.6685 cumulative_comm_bytes=1114603315200
+[36m(head, rank=0, pid=3858)[0m 
+ 72%|███████▏  | 360/500 [30:04<11:27,  4.91s/it]
+                                                 
+{'loss': '7.527', 'grad_norm': '1.351', 'learning_rate': '4.042e-07', 'epoch': '4.865'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  72%|███████▏  | 360/500 [30:04<11:27,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  72%|███████▏  | 361/500 [30:09<11:27,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  72%|███████▏  | 362/500 [30:14<11:24,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  73%|███████▎  | 363/500 [30:19<11:17,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  73%|███████▎  | 364/500 [30:24<11:16,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  73%|███████▎  | 365/500 [30:29<11:14,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  73%|███████▎  | 366/500 [30:34<11:09,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  73%|███████▎  | 367/500 [30:40<11:06,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  74%|███████▎  | 368/500 [30:44<10:59,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  74%|███████▍  | 369/500 [30:49<10:54,  4.99s/it][Comm] step=370 avg_step_time_s=5.0026 cumulative_comm_time_s=1734.8799 cumulative_comm_bytes=1145564518400
+[36m(head, rank=0, pid=3858)[0m 
+ 74%|███████▍  | 370/500 [30:54<10:50,  5.00s/it]
+                                                 
+{'loss': '7.535', 'grad_norm': '1.366', 'learning_rate': '3.524e-07', 'epoch': '5'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  74%|███████▍  | 370/500 [30:55<10:50,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  74%|███████▍  | 371/500 [30:59<10:41,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  74%|███████▍  | 372/500 [31:04<10:34,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  75%|███████▍  | 373/500 [31:09<10:27,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  75%|███████▍  | 374/500 [31:14<10:17,  4.90s/it]
+[36m(head, rank=0, pid=3858)[0m  75%|███████▌  | 375/500 [31:19<10:09,  4.88s/it]
+[36m(head, rank=0, pid=3858)[0m  75%|███████▌  | 376/500 [31:24<10:03,  4.87s/it]
+[36m(head, rank=0, pid=3858)[0m  75%|███████▌  | 377/500 [31:29<10:01,  4.89s/it]
+[36m(head, rank=0, pid=3858)[0m  76%|███████▌  | 378/500 [31:34<10:04,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  76%|███████▌  | 379/500 [31:39<09:59,  4.96s/it][Comm] step=380 avg_step_time_s=4.9136 cumulative_comm_time_s=1781.1716 cumulative_comm_bytes=1176525721600
+[36m(head, rank=0, pid=3858)[0m 
+ 76%|███████▌  | 380/500 [31:44<09:53,  4.95s/it]
+                                                 
+{'loss': '7.531', 'grad_norm': '1.348', 'learning_rate': '3.035e-07', 'epoch': '5.135'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  76%|███████▌  | 380/500 [31:44<09:53,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  76%|███████▌  | 381/500 [31:48<09:45,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  76%|███████▋  | 382/500 [31:53<09:39,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  77%|███████▋  | 383/500 [31:58<09:33,  4.90s/it]
+[36m(head, rank=0, pid=3858)[0m  77%|███████▋  | 384/500 [32:03<09:27,  4.90s/it]
+[36m(head, rank=0, pid=3858)[0m  77%|███████▋  | 385/500 [32:08<09:25,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  77%|███████▋  | 386/500 [32:13<09:20,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  77%|███████▋  | 387/500 [32:18<09:16,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  78%|███████▊  | 388/500 [32:23<09:11,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  78%|███████▊  | 389/500 [32:28<09:08,  4.94s/it][Comm] step=390 avg_step_time_s=4.9133 cumulative_comm_time_s=1827.4942 cumulative_comm_bytes=1207486924800
+[36m(head, rank=0, pid=3858)[0m 
+ 78%|███████▊  | 390/500 [32:33<09:02,  4.93s/it]
+                                                 
+{'loss': '7.498', 'grad_norm': '1.373', 'learning_rate': '2.576e-07', 'epoch': '5.27'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  78%|███████▊  | 390/500 [32:33<09:02,  4.93s/it]
+[36m(head, rank=0, pid=3858)[0m  78%|███████▊  | 391/500 [32:38<08:59,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  78%|███████▊  | 392/500 [32:43<08:51,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  79%|███████▊  | 393/500 [32:48<08:47,  4.93s/it]
+[36m(head, rank=0, pid=3858)[0m  79%|███████▉  | 394/500 [32:53<08:43,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  79%|███████▉  | 395/500 [32:57<08:36,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  79%|███████▉  | 396/500 [33:02<08:34,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  79%|███████▉  | 397/500 [33:07<08:26,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  80%|███████▉  | 398/500 [33:12<08:23,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  80%|███████▉  | 399/500 [33:17<08:17,  4.93s/it][Comm] step=400 avg_step_time_s=4.9449 cumulative_comm_time_s=1874.1347 cumulative_comm_bytes=1238448128000
+[36m(head, rank=0, pid=3858)[0m 
+ 80%|████████  | 400/500 [33:22<08:16,  4.97s/it]
+                                                 
+{'loss': '7.519', 'grad_norm': '1.378', 'learning_rate': '2.149e-07', 'epoch': '5.405'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  80%|████████  | 400/500 [33:22<08:16,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   0%|          | 0/16 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  25%|██▌       | 4/16 [00:00<00:00, 28.13it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  44%|████▍     | 7/16 [00:00<00:00, 23.78it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  62%|██████▎   | 10/16 [00:00<00:00, 22.60it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  81%|████████▏ | 13/16 [00:00<00:00, 21.97it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.46it/s][A
+                                                 
+[36m(head, rank=0, pid=3858)[0m 
+                                               
+[A{'eval_loss': '6.828', 'eval_runtime': '0.7888', 'eval_samples_per_second': '632.6', 'eval_steps_per_second': '20.28', 'epoch': '5.405'}
+[36m(head, rank=0, pid=3858)[0m 
+ 80%|████████  | 400/500 [33:23<08:16,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.46it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m                                                [A
+[36m(head, rank=0, pid=3858)[0m  80%|████████  | 401/500 [33:28<08:33,  5.19s/it]
+[36m(head, rank=0, pid=3858)[0m  80%|████████  | 402/500 [33:33<08:22,  5.13s/it]
+[36m(head, rank=0, pid=3858)[0m  81%|████████  | 403/500 [33:38<08:16,  5.11s/it]
+[36m(head, rank=0, pid=3858)[0m  81%|████████  | 404/500 [33:43<08:07,  5.08s/it]
+[36m(head, rank=0, pid=3858)[0m  81%|████████  | 405/500 [33:48<08:02,  5.08s/it]
+[36m(head, rank=0, pid=3858)[0m  81%|████████  | 406/500 [33:53<07:55,  5.05s/it]
+[36m(head, rank=0, pid=3858)[0m  81%|████████▏ | 407/500 [33:58<07:45,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  82%|████████▏ | 408/500 [34:03<07:41,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  82%|████████▏ | 409/500 [34:08<07:35,  5.01s/it][Comm] step=410 avg_step_time_s=5.0702 cumulative_comm_time_s=1921.2384 cumulative_comm_bytes=1269409331200
+[36m(head, rank=0, pid=3858)[0m 
+ 82%|████████▏ | 410/500 [34:13<07:28,  4.98s/it]
+                                                 
+{'loss': '7.484', 'grad_norm': '1.323', 'learning_rate': '1.757e-07', 'epoch': '5.541'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  82%|████████▏ | 410/500 [34:13<07:28,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  82%|████████▏ | 411/500 [34:18<07:22,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  82%|████████▏ | 412/500 [34:23<07:18,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  83%|████████▎ | 413/500 [34:28<07:16,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  83%|████████▎ | 414/500 [34:33<07:12,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  83%|████████▎ | 415/500 [34:38<07:07,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  83%|████████▎ | 416/500 [34:43<07:04,  5.05s/it]
+[36m(head, rank=0, pid=3858)[0m  83%|████████▎ | 417/500 [34:48<06:59,  5.05s/it]
+[36m(head, rank=0, pid=3858)[0m  84%|████████▎ | 418/500 [34:53<06:54,  5.05s/it]
+[36m(head, rank=0, pid=3858)[0m  84%|████████▍ | 419/500 [34:58<06:45,  5.00s/it][Comm] step=420 avg_step_time_s=5.0331 cumulative_comm_time_s=1968.7513 cumulative_comm_bytes=1300370534400
+[36m(head, rank=0, pid=3858)[0m 
+ 84%|████████▍ | 420/500 [35:03<06:42,  5.03s/it]
+                                                 
+{'loss': '7.509', 'grad_norm': '1.411', 'learning_rate': '1.401e-07', 'epoch': '5.676'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  84%|████████▍ | 420/500 [35:03<06:42,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  84%|████████▍ | 421/500 [35:08<06:36,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  84%|████████▍ | 422/500 [35:13<06:30,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  85%|████████▍ | 423/500 [35:18<06:22,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  85%|████████▍ | 424/500 [35:23<06:15,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  85%|████████▌ | 425/500 [35:28<06:09,  4.93s/it]
+[36m(head, rank=0, pid=3858)[0m  85%|████████▌ | 426/500 [35:33<06:04,  4.93s/it]
+[36m(head, rank=0, pid=3858)[0m  85%|████████▌ | 427/500 [35:38<05:57,  4.90s/it]
+[36m(head, rank=0, pid=3858)[0m  86%|████████▌ | 428/500 [35:43<05:52,  4.90s/it]
+[36m(head, rank=0, pid=3858)[0m  86%|████████▌ | 429/500 [35:47<05:47,  4.89s/it][Comm] step=430 avg_step_time_s=4.9081 cumulative_comm_time_s=2015.0298 cumulative_comm_bytes=1331331737600
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  86%|████████▌ | 430/500 [35:52<05:43,  4.91s/it]
+                                                 
+{'loss': '7.505', 'grad_norm': '1.354', 'learning_rate': '1.082e-07', 'epoch': '5.811'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  86%|████████▌ | 430/500 [35:52<05:43,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  86%|████████▌ | 431/500 [35:57<05:38,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  86%|████████▋ | 432/500 [36:02<05:37,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  87%|████████▋ | 433/500 [36:07<05:34,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  87%|████████▋ | 434/500 [36:12<05:29,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  87%|████████▋ | 435/500 [36:17<05:24,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  87%|████████▋ | 436/500 [36:22<05:21,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m  87%|████████▋ | 437/500 [36:27<05:13,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  88%|████████▊ | 438/500 [36:32<05:07,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  88%|████████▊ | 439/500 [36:37<05:00,  4.92s/it][Comm] step=440 avg_step_time_s=4.9723 cumulative_comm_time_s=2061.9386 cumulative_comm_bytes=1362292940800
+[36m(head, rank=0, pid=3858)[0m 
+ 88%|████████▊ | 440/500 [36:42<04:56,  4.93s/it]
+                                                 
+{'loss': '7.505', 'grad_norm': '1.344', 'learning_rate': '8.029e-08', 'epoch': '5.946'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  88%|████████▊ | 440/500 [36:42<04:56,  4.93s/it]
+[36m(head, rank=0, pid=3858)[0m  88%|████████▊ | 441/500 [36:47<04:49,  4.90s/it]
+[36m(head, rank=0, pid=3858)[0m  88%|████████▊ | 442/500 [36:52<04:43,  4.89s/it]
+[36m(head, rank=0, pid=3858)[0m  89%|████████▊ | 443/500 [36:57<04:40,  4.93s/it]
+[36m(head, rank=0, pid=3858)[0m  89%|████████▉ | 444/500 [37:02<04:35,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  89%|████████▉ | 445/500 [37:07<04:32,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  89%|████████▉ | 446/500 [37:12<04:28,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  89%|████████▉ | 447/500 [37:17<04:22,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  90%|████████▉ | 448/500 [37:22<04:18,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  90%|████████▉ | 449/500 [37:27<04:14,  4.99s/it][Comm] step=450 avg_step_time_s=4.9546 cumulative_comm_time_s=2108.6316 cumulative_comm_bytes=1393254144000
+[36m(head, rank=0, pid=3858)[0m 
+ 90%|█████████ | 450/500 [37:32<04:08,  4.98s/it]
+                                                 
+{'loss': '7.477', 'grad_norm': '1.384', 'learning_rate': '5.635e-08', 'epoch': '6.081'}
+[36m(head, rank=0, pid=3858)[0m 
+ 90%|█████████ | 450/500 [37:32<04:08,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   0%|          | 0/16 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  25%|██▌       | 4/16 [00:00<00:00, 28.49it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  44%|████▍     | 7/16 [00:00<00:00, 24.16it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  62%|██████▎   | 10/16 [00:00<00:00, 22.68it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  81%|████████▏ | 13/16 [00:00<00:00, 21.94it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m 100%|██████████| 16/16 [00:00<00:00, 21.56it/s][A
+                                                 
+[36m(head, rank=0, pid=3858)[0m 
+                                               
+[A{'eval_loss': '6.818', 'eval_runtime': '0.7861', 'eval_samples_per_second': '634.8', 'eval_steps_per_second': '20.35', 'epoch': '6.081'}
+[36m(head, rank=0, pid=3858)[0m 
+ 90%|█████████ | 450/500 [37:32<04:08,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.56it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m                                                [A
+[36m(head, rank=0, pid=3858)[0m  90%|█████████ | 451/500 [37:37<04:16,  5.23s/it]
+[36m(head, rank=0, pid=3858)[0m  90%|█████████ | 452/500 [37:42<04:06,  5.13s/it]
+[36m(head, rank=0, pid=3858)[0m  91%|█████████ | 453/500 [37:47<03:57,  5.05s/it]
+[36m(head, rank=0, pid=3858)[0m  91%|█████████ | 454/500 [37:52<03:50,  5.01s/it]
+[36m(head, rank=0, pid=3858)[0m  91%|█████████ | 455/500 [37:57<03:44,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  91%|█████████ | 456/500 [38:02<03:37,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  91%|█████████▏| 457/500 [38:07<03:33,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  92%|█████████▏| 458/500 [38:12<03:26,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  92%|█████████▏| 459/500 [38:17<03:22,  4.94s/it][Comm] step=460 avg_step_time_s=5.0097 cumulative_comm_time_s=2155.1304 cumulative_comm_bytes=1424215347200
+[36m(head, rank=0, pid=3858)[0m 
+ 92%|█████████▏| 460/500 [38:22<03:18,  4.96s/it]
+                                                 
+{'loss': '7.486', 'grad_norm': '1.319', 'learning_rate': '3.654e-08', 'epoch': '6.216'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  92%|█████████▏| 460/500 [38:22<03:18,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  92%|█████████▏| 461/500 [38:27<03:13,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  92%|█████████▏| 462/500 [38:32<03:09,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  93%|█████████▎| 463/500 [38:37<03:04,  4.98s/it]
+[36m(head, rank=0, pid=3858)[0m  93%|█████████▎| 464/500 [38:42<02:59,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  93%|█████████▎| 465/500 [38:47<02:54,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  93%|█████████▎| 466/500 [38:51<02:47,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  93%|█████████▎| 467/500 [38:56<02:43,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  94%|█████████▎| 468/500 [39:01<02:39,  4.97s/it]
+[36m(head, rank=0, pid=3858)[0m  94%|█████████▍| 469/500 [39:06<02:33,  4.96s/it][Comm] step=470 avg_step_time_s=4.9884 cumulative_comm_time_s=2202.1734 cumulative_comm_bytes=1455176550400
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  94%|█████████▍| 470/500 [39:12<02:30,  5.03s/it]
+                                                 
+{'loss': '7.482', 'grad_norm': '1.351', 'learning_rate': '2.095e-08', 'epoch': '6.351'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  94%|█████████▍| 470/500 [39:12<02:30,  5.03s/it]
+[36m(head, rank=0, pid=3858)[0m  94%|█████████▍| 471/500 [39:16<02:24,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  94%|█████████▍| 472/500 [39:21<02:19,  4.99s/it]
+[36m(head, rank=0, pid=3858)[0m  95%|█████████▍| 473/500 [39:27<02:16,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  95%|█████████▍| 474/500 [39:32<02:10,  5.00s/it]
+[36m(head, rank=0, pid=3858)[0m  95%|█████████▌| 475/500 [39:37<02:06,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  95%|█████████▌| 476/500 [39:42<02:01,  5.08s/it]
+[36m(head, rank=0, pid=3858)[0m  95%|█████████▌| 477/500 [39:47<01:55,  5.04s/it]
+[36m(head, rank=0, pid=3858)[0m  96%|█████████▌| 478/500 [39:52<01:51,  5.07s/it]
+[36m(head, rank=0, pid=3858)[0m  96%|█████████▌| 479/500 [39:57<01:45,  5.04s/it][Comm] step=480 avg_step_time_s=5.0107 cumulative_comm_time_s=2249.4637 cumulative_comm_bytes=1486137753600
+[36m(head, rank=0, pid=3858)[0m 
+ 96%|█████████▌| 480/500 [40:02<01:39,  4.96s/it]
+                                                 
+{'loss': '7.492', 'grad_norm': '1.326', 'learning_rate': '9.63e-09', 'epoch': '6.486'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  96%|█████████▌| 480/500 [40:02<01:39,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  96%|█████████▌| 481/500 [40:07<01:34,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  96%|█████████▋| 482/500 [40:12<01:29,  4.95s/it]
+[36m(head, rank=0, pid=3858)[0m  97%|█████████▋| 483/500 [40:16<01:23,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  97%|█████████▋| 484/500 [40:21<01:18,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  97%|█████████▋| 485/500 [40:26<01:13,  4.90s/it]
+[36m(head, rank=0, pid=3858)[0m  97%|█████████▋| 486/500 [40:31<01:09,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  97%|█████████▋| 487/500 [40:36<01:03,  4.91s/it]
+[36m(head, rank=0, pid=3858)[0m  98%|█████████▊| 488/500 [40:41<00:59,  4.94s/it]
+[36m(head, rank=0, pid=3858)[0m  98%|█████████▊| 489/500 [40:46<00:54,  4.97s/it][Comm] step=490 avg_step_time_s=4.9364 cumulative_comm_time_s=2296.0081 cumulative_comm_bytes=1517098956800
+[36m(head, rank=0, pid=3858)[0m 
+ 98%|█████████▊| 490/500 [40:51<00:49,  4.96s/it]
+                                                 
+{'loss': '7.519', 'grad_norm': '1.31', 'learning_rate': '2.645e-09', 'epoch': '6.622'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  98%|█████████▊| 490/500 [40:51<00:49,  4.96s/it]
+[36m(head, rank=0, pid=3858)[0m  98%|█████████▊| 491/500 [40:56<00:44,  4.93s/it]
+[36m(head, rank=0, pid=3858)[0m  98%|█████████▊| 492/500 [41:01<00:39,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  99%|█████████▊| 493/500 [41:06<00:34,  4.89s/it]
+[36m(head, rank=0, pid=3858)[0m  99%|█████████▉| 494/500 [41:11<00:29,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  99%|█████████▉| 495/500 [41:16<00:24,  4.92s/it]
+[36m(head, rank=0, pid=3858)[0m  99%|█████████▉| 496/500 [41:20<00:19,  4.86s/it]
+[36m(head, rank=0, pid=3858)[0m  99%|█████████▉| 497/500 [41:25<00:14,  4.87s/it]
+[36m(head, rank=0, pid=3858)[0m 100%|█████████▉| 498/500 [41:30<00:09,  4.87s/it]
+[36m(head, rank=0, pid=3858)[0m 100%|█████████▉| 499/500 [41:35<00:04,  4.88s/it][Comm] step=500 avg_step_time_s=4.8823 cumulative_comm_time_s=2342.0134 cumulative_comm_bytes=1548060160000
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 500/500 [41:40<00:00,  4.90s/it]
+                                                 
+{'loss': '7.485', 'grad_norm': '1.32', 'learning_rate': '2.187e-11', 'epoch': '6.757'}
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m 100%|██████████| 500/500 [41:40<00:00,  4.90s/it]
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   0%|          | 0/16 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  25%|██▌       | 4/16 [00:00<00:00, 28.43it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  44%|████▍     | 7/16 [00:00<00:00, 23.99it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  62%|██████▎   | 10/16 [00:00<00:00, 22.63it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m  81%|████████▏ | 13/16 [00:00<00:00, 21.97it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.50it/s][A
+                                                 
+[36m(head, rank=0, pid=3858)[0m 
+                                               
+[A{'eval_loss': '6.816', 'eval_runtime': '0.7884', 'eval_samples_per_second': '632.9', 'eval_steps_per_second': '20.3', 'epoch': '6.757'}
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 500/500 [41:41<00:00,  4.90s/it]
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 16/16 [00:00<00:00, 21.50it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+                                               [A
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s][A
+[36m(head, rank=0, pid=3858)[0m 
+Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.20s/it][A
+Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.20s/it]
+[36m(head, rank=0, pid=3858)[0m 
+                                                 
+{'train_runtime': '2512', 'train_samples_per_second': '12.74', 'train_steps_per_second': '0.199', 'train_loss': '8.056', 'epoch': '6.757'}
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 500/500 [41:49<00:00,  4.90s/it]======================================================================
+[36m(head, rank=0, pid=3858)[0m [Comm] Communication summary
+[36m(head, rank=0, pid=3858)[0m [Comm]   world_size:                              4
+[36m(head, rank=0, pid=3858)[0m [Comm]   trainable parameters:                    774,030,080
+[36m(head, rank=0, pid=3858)[0m [Comm]   theoretical grad payload / step (fp32):   3,096,120,320 bytes
+[36m(head, rank=0, pid=3858)[0m [Comm]   theoretical ring all-reduce bytes/GPU/step:4,644,180,480 bytes
+[36m(head, rank=0, pid=3858)[0m [Comm]   measured total comm time (whole run):     2342.0134 s
+[36m(head, rank=0, pid=3858)[0m [Comm]   measured total bytes communicated:        1,548,060,160,000 bytes
+[36m(head, rank=0, pid=3858)[0m [Comm]   measured avg comm time / all-reduce call: 0.043058 s
+[36m(head, rank=0, pid=3858)[0m [Comm]   measured avg comm time / optimizer step:  4.684027 s
+[36m(head, rank=0, pid=3858)[0m ======================================================================
+[36m(head, rank=0, pid=3858)[0m 
+100%|██████████| 500/500 [41:49<00:00,  5.02s/it]
+[36m(head, rank=0, pid=3858)[0m [Done] Training complete — 500 steps finished.
+[36m(head, rank=0, pid=3858)[0m 
+[36m(head, rank=0, pid=3858)[0m   0%|          | 0/16 [00:00<?, ?it/s]
+[36m(head, rank=0, pid=3858)[0m  25%|██▌       | 4/16 [00:00<00:00, 28.65it/s]
+[36m(head, rank=0, pid=3858)[0m  44%|████▍     | 7/16 [00:00<00:00, 24.17it/s]
+[36m(head, rank=0, pid=3858)[0m  62%|██████▎   | 10/16 [00:00<00:00, 22.70it/s]
+[36m(head, rank=0, pid=3858)[0m  81%|████████▏ | 13/16 [00:00<00:00, 21.99it/s]
+100%|██████████| 16/16 [00:00<00:00, 21.64it/s]
+100%|██████████| 16/16 [00:00<00:00, 21.54it/s]
+[36m(head, rank=0, pid=3858)[0m ======================================================================
+[36m(head, rank=0, pid=3858)[0m [Inference] Final evaluation (inference) performance
+[36m(head, rank=0, pid=3858)[0m [Inference]   eval_loss: 6.816244125366211
+[36m(head, rank=0, pid=3858)[0m [Inference]   eval_runtime: 0.7868
+[36m(head, rank=0, pid=3858)[0m [Inference]   eval_samples_per_second: 634.245
+[36m(head, rank=0, pid=3858)[0m [Inference]   eval_steps_per_second: 20.337
+[36m(head, rank=0, pid=3858)[0m [Inference]   epoch: 6.756756756756757
+[36m(head, rank=0, pid=3858)[0m ======================================================================
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO comm 0x1d95e5d0 rank 2 nranks 4 cudaDev 0 busId 8d000 - Destroy COMPLETE
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO comm 0x2c7a1020 rank 0 nranks 4 cudaDev 0 busId 8d000 - Destroy COMPLETE
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO comm 0x491c28e0 rank 3 nranks 4 cudaDev 0 busId 8d000 - Destroy COMPLETE
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO comm 0x18f32820 rank 1 nranks 4 cudaDev 0 busId 8d000 - Destroy COMPLETE
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ddp4-f35a7724-worker2:4437:4437 [0] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault
+[36m(head, rank=0, pid=3858)[0m ddp4-f35a7724-head:5328:5328 [0] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ddp4-f35a7724-worker3:4251:4251 [0] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ddp4-f35a7724-worker1:4241:4241 [0] NCCL INFO ENV/Plugin: Closing env plugin ncclEnvDefault
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m + __skypilot_user_exit_code=0
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ++ findmnt -t fuse.rclone --noheading
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m ++ wc -l
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m + '[' 0 -gt 0 ']'
+[36m(worker3, rank=3, pid=3427, ip=10.31.7.250)[0m + exit 0
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m + __skypilot_user_exit_code=0
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ++ findmnt -t fuse.rclone --noheading
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m ++ wc -l
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m + '[' 0 -gt 0 ']'
+[36m(worker2, rank=2, pid=3649, ip=10.24.33.49)[0m + exit 0
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m + __skypilot_user_exit_code=0
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ++ wc -l
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m ++ findmnt -t fuse.rclone --noheading
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m + '[' 0 -gt 0 ']'
+[36m(worker1, rank=1, pid=3449, ip=10.12.2.37)[0m + exit 0
+[36m(head, rank=0, pid=3858)[0m + __skypilot_user_exit_code=0
+[36m(head, rank=0, pid=3858)[0m ++ findmnt -t fuse.rclone --noheading
+[36m(head, rank=0, pid=3858)[0m ++ wc -l
+[36m(head, rank=0, pid=3858)[0m + '[' 0 -gt 0 ']'
+[36m(head, rank=0, pid=3858)[0m + exit 0
+[0m[32m✓ Job finished (status: SUCCEEDED).[0m[0m

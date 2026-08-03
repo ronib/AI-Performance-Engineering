@@ -1,0 +1,44 @@
+diff --git a/astropy/timeseries/core.py b/astropy/timeseries/core.py
+index c279f35f8..3248efae1 100644
+--- a/astropy/timeseries/core.py
++++ b/astropy/timeseries/core.py
+@@ -76,9 +76,36 @@ class BaseTimeSeries(QTable):
+ 
+             elif self.colnames[:len(required_columns)] != required_columns:
+ 
+-                raise ValueError("{} object is invalid - expected '{}' "
+-                                 "as the first column{} but found '{}'"
+-                                 .format(self.__class__.__name__, required_columns[0], plural, self.colnames[0]))
++                if self.colnames[0] != required_columns[0]:
++
++                    raise ValueError("{} object is invalid - expected '{}' "
++                                     "as the first column{} but found '{}'"
++                                     .format(self.__class__.__name__, required_columns[0], plural, self.colnames[0]))
++
++                else:
++
++                    # Check if we are simply missing some required columns
++                    missing = set(required_columns) - set(self.colnames)
++
++                    if missing:
++
++                        required_str = ", ".join([f"'{c}'" for c in required_columns])
++
++                        raise ValueError("{} object is invalid - expected {} "
++                                         "as the first {} column(s) but "
++                                         "required column(s) {} not present".format(
++                                             self.__class__.__name__, required_str, len(required_columns),
++                                             ", ".join([f"'{c}'" for c in missing])))
++
++                    else:
++
++                        # First column is correct and we have all required columns,
++                        # so the issue is that a required column is in the wrong position
++                        for i in range(1, len(required_columns)):
++                            if self.colnames[i] != required_columns[i]:
++                                raise ValueError("{} object is invalid - expected '{}' "
++                                                 "as the second column but found '{}'"
++                                                 .format(self.__class__.__name__, required_columns[i], self.colnames[i]))
+ 
+             if (self._required_columns_relax
+                     and self._required_columns == self.colnames[:len(self._required_columns)]):

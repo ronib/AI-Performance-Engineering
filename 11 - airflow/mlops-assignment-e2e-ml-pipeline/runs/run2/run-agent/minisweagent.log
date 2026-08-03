@@ -1,0 +1,13 @@
+2026-07-07 15:50:31,340 - minisweagent - INFO - Loading dataset princeton-nlp/SWE-Bench_Verified, split test...
+2026-07-07 15:50:33,881 - minisweagent - INFO - Instance slice: 500 -> 3 instances
+2026-07-07 15:50:33,882 - minisweagent - INFO - Running on 3 instances...
+2026-07-07 15:50:33,882 - minisweagent - INFO - Building agent config from specs: ['/home/ubuntu/mlops-assignment-e2e-ml-pipeline/.venv/lib/python3.12/site-packages/minisweagent/config/benchmarks/swebench.yaml']
+2026-07-07 15:50:35,418 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-21d7d58e -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-12907:latest sleep 2h
+2026-07-07 15:50:35,419 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-b857b0a1 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-13033:latest sleep 2h
+2026-07-07 15:50:35,419 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-c8d0da9e -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-13236:latest sleep 2h
+2026-07-07 15:50:35,631 - minisweagent.environment - INFO - Started container minisweagent-b857b0a1 with ID 61fb96227b2e901297c4e702b061e86d058f01b0caf8d90800d78dc92c0ad9ba
+2026-07-07 15:50:35,646 - minisweagent.environment - INFO - Started container minisweagent-21d7d58e with ID a8d79640f7f73492177b6798d5ebe30a6a0d4e8d09b9704df5b2be254149b50b
+2026-07-07 15:50:35,656 - minisweagent.environment - INFO - Started container minisweagent-c8d0da9e with ID e1473bf2bfcf3bad5dcbd58f2745d987bb37bab0add1cad66366b8dcf694368b
+2026-07-07 15:52:41,131 - minisweagent - INFO - Saved trajectory to '/home/ubuntu/mlops-assignment-e2e-ml-pipeline/runs/run2/run-agent/astropy__astropy-12907/astropy__astropy-12907.traj.json'
+2026-07-07 15:54:50,514 - minisweagent - INFO - Saved trajectory to '/home/ubuntu/mlops-assignment-e2e-ml-pipeline/runs/run2/run-agent/astropy__astropy-13236/astropy__astropy-13236.traj.json'
+2026-07-07 15:55:39,175 - minisweagent - INFO - Saved trajectory to '/home/ubuntu/mlops-assignment-e2e-ml-pipeline/runs/run2/run-agent/astropy__astropy-13033/astropy__astropy-13033.traj.json'

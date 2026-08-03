@@ -1,0 +1,25 @@
+➜ kubectl get nodes
+NAME                                 STATUS   ROLES    AGE     VERSION
+computeinstance-e00d9sn0e6wy757gmf   Ready    <none>   8m32s   v1.33.7
+computeinstance-e00emqhghsmnt29434   Ready    <none>   8m39s   v1.33.7
+roni.bardavid@roni nebius 7 %
+
+
+➜ sky api info
+SkyPilot client version: 0.12.3, commit: 9578bbb678b88b24c8244893afe6a4f967750ff4
+Using SkyPilot API server and dashboard: https://public-e00-gvv87wmewv47b9p-vrj0943trgvc5s2-skypilot.gw.msp.eu-north1.nebius.cloud
+├── Status: ApiServerStatus.HEALTHY, commit: 1cddb2d14981bbedff5b530a8a84aa3e585a78f1, version: 1.0.0.dev20260516
+├── User: tenantuseraccount-e00g7wggg01z7j2gj2 (f35a7724)
+└── Endpoint set via /Users/roni.bardavid/.sky/config.yaml
+roni.bardavid@roni nebius 7 % sky check kubernetes
+
+➜ sky check kubernetes
+🎉 Enabled infra 🎉
+  Kubernetes [compute]
+    Allowed contexts:
+    └── roni-bardavid-tomato-angelfish-cluster-9
+
+To enable a cloud, follow the hints above and rerun: sky check
+If any problems remain, refer to detailed docs at: https://docs.skypilot.co/en/latest/getting-started/installation.html
+
+Using SkyPilot API server: https://public-e00-gvv87wmewv47b9p-vrj0943trgvc5s2-skypilot.gw.msp.eu-north1.nebius.cloud
